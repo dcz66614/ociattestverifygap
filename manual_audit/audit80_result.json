@@ -1,0 +1,22 @@
+{
+ "agree": 80,
+ "total": 80,
+ "by_class": {
+  "signed": {
+   "agree": 35,
+   "total": 35
+  },
+  "signed_attestation_only": {
+   "agree": 3,
+   "total": 3
+  },
+  "A1": {
+   "agree": 20,
+   "total": 20
+  },
+  "A2": {
+   "agree": 22,
+   "total": 22
+  }
+ }
+}

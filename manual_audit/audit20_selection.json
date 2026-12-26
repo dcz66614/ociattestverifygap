@@ -1,0 +1,182 @@
+[
+ {
+  "chart": "ory/kratos",
+  "rank": 398,
+  "stratum": 2,
+  "phase": "pilot",
+  "bucket": "eligible",
+  "class": "signed",
+  "raw_file": "data/raw/pilot/s2_r00398_ory__kratos.json"
+ },
+ {
+  "chart": "gissilabs/vaultwarden",
+  "rank": 190,
+  "stratum": 1,
+  "phase": "pilot",
+  "bucket": "eligible",
+  "class": "signed",
+  "raw_file": "data/raw/pilot/s1_r00190_gissilabs__vaultwarden.json"
+ },
+ {
+  "chart": "k8s-stuck-pod-cleaner/stuck-pod-cleaner",
+  "rank": 3118,
+  "stratum": 3,
+  "phase": "pilot",
+  "bucket": "eligible",
+  "class": "signed",
+  "raw_file": "data/raw/pilot/s3_r03118_k8s-stuck-pod-cleaner__stuck-pod-cleaner.json"
+ },
+ {
+  "chart": "cloudpirates-keycloak/keycloak",
+  "rank": 164,
+  "stratum": 1,
+  "phase": "pilot",
+  "bucket": "eligible",
+  "class": "A1",
+  "raw_file": "data/raw/pilot/s1_r00164_cloudpirates-keycloak__keycloak.json"
+ },
+ {
+  "chart": "polyaxon/agent",
+  "rank": 10993,
+  "stratum": 4,
+  "phase": "pilot",
+  "bucket": "eligible",
+  "class": "A1",
+  "raw_file": "data/raw/pilot/s4_r10993_polyaxon__agent.json"
+ },
+ {
+  "chart": "airflow-helm/airflow",
+  "rank": 88,
+  "stratum": 1,
+  "phase": "pilot",
+  "bucket": "eligible",
+  "class": "A1",
+  "raw_file": "data/raw/pilot/s1_r00088_airflow-helm__airflow.json"
+ },
+ {
+  "chart": "saam-helm-test/test-helm-app2",
+  "rank": 18646,
+  "stratum": 4,
+  "phase": "pilot",
+  "bucket": "eligible",
+  "class": "A2",
+  "raw_file": "data/raw/pilot/s4_r18646_saam-helm-test__test-helm-app2.json"
+ },
+ {
+  "chart": "oada/oada",
+  "rank": 2788,
+  "stratum": 3,
+  "phase": "pilot",
+  "bucket": "eligible",
+  "class": "A2",
+  "raw_file": "data/raw/pilot/s3_r02788_oada__oada.json"
+ },
+ {
+  "chart": "geek-cookbook/zwavejs2mqtt",
+  "rank": 3261,
+  "stratum": 3,
+  "phase": "pilot",
+  "bucket": "eligible",
+  "class": "A2",
+  "raw_file": "data/raw/pilot/s3_r03261_geek-cookbook__zwavejs2mqtt.json"
+ },
+ {
+  "chart": "quench-polaris/polaris",
+  "rank": 8881,
+  "stratum": 4,
+  "phase": "pilot",
+  "bucket": "non_docker_registry",
+  "class": null,
+  "raw_file": "data/raw/pilot/s4_r08881_quench-polaris__polaris.json"
+ },
+ {
+  "chart": "aegis-oci-ghcr/aegis",
+  "rank": 4316,
+  "stratum": 3,
+  "phase": "pilot",
+  "bucket": "non_docker_registry",
+  "class": null,
+  "raw_file": "data/raw/pilot/s3_r04316_aegis-oci-ghcr__aegis.json"
+ },
+ {
+  "chart": "stackable-kafka-operator/kafka-operator",
+  "rank": 1047,
+  "stratum": 2,
+  "phase": "pilot",
+  "bucket": "non_docker_registry",
+  "class": null,
+  "raw_file": "data/raw/pilot/s2_r01047_stackable-kafka-operator__kafka-operator.json"
+ },
+ {
+  "chart": "prometheus-community/prometheus-operator-crds",
+  "rank": 138,
+  "stratum": 1,
+  "phase": "pilot",
+  "bucket": "chart_no_indexed_images",
+  "class": null,
+  "raw_file": "data/raw/pilot/s1_r00138_prometheus-community__prometheus-operator-crds.json"
+ },
+ {
+  "chart": "wyrihaximusnet/redirect",
+  "rank": 2984,
+  "stratum": 3,
+  "phase": "pilot",
+  "bucket": "chart_no_indexed_images",
+  "class": null,
+  "raw_file": "data/raw/pilot/s3_r02984_wyrihaximusnet__redirect.json"
+ },
+ {
+  "chart": "kubmeta/blackfire",
+  "rank": 3306,
+  "stratum": 3,
+  "phase": "pilot",
+  "bucket": "chart_no_indexed_images",
+  "class": null,
+  "raw_file": "data/raw/pilot/s3_r03306_kubmeta__blackfire.json"
+ },
+ {
+  "chart": "bitnami/clickhouse",
+  "rank": 156,
+  "stratum": 1,
+  "phase": "pilot",
+  "bucket": "image_or_tag_not_found_404",
+  "class": null,
+  "raw_file": "data/raw/pilot/s1_r00156_bitnami__clickhouse.json"
+ },
+ {
+  "chart": "bitnami/kong",
+  "rank": 492,
+  "stratum": 2,
+  "phase": "pilot",
+  "bucket": "image_or_tag_not_found_404",
+  "class": null,
+  "raw_file": "data/raw/pilot/s2_r00492_bitnami__kong.json"
+ },
+ {
+  "chart": "bitnami/grafana",
+  "rank": 108,
+  "stratum": 1,
+  "phase": "pilot",
+  "bucket": "image_or_tag_not_found_404",
+  "class": null,
+  "raw_file": "data/raw/pilot/s1_r00108_bitnami__grafana.json"
+ },
+ {
+  "chart": "eclipse-aerios/openfaas2",
+  "rank": 8539,
+  "stratum": 4,
+  "phase": "pilot",
+  "bucket": "private_or_auth_gated",
+  "class": null,
+  "raw_file": "data/raw/pilot/s4_r08539_eclipse-aerios__openfaas2.json"
+ },
+ {
+  "chart": "ublhub/ublhub",
+  "rank": 18860,
+  "stratum": 4,
+  "phase": "pilot",
+  "bucket": "private_or_auth_gated",
+  "class": null,
+  "raw_file": "data/raw/pilot/s4_r18860_ublhub__ublhub.json"
+ }
+]

@@ -1,0 +1,1889 @@
+[
+ {
+  "chart": "ory/kratos",
+  "rank": 398,
+  "stratum": 2,
+  "phase": "pilot",
+  "raw_file": "data/raw/pilot/s2_r00398_ory__kratos.json",
+  "pipeline": {
+   "bucket": "eligible",
+   "class": "signed",
+   "track_a": false,
+   "reason": null
+  },
+  "detail_status": 200,
+  "containers_images": [
+   {
+    "name": "",
+    "image": "docker.io/oryd/kratos:v26.2.0",
+    "whitelisted": false
+   }
+  ],
+  "chart_signed": false,
+  "signatures": null,
+  "primary_image": "docker.io/oryd/kratos:v26.2.0",
+  "registry": "docker.io",
+  "owner": "oryd",
+  "repository": "oryd/kratos",
+  "tag": "v26.2.0",
+  "manifest_status": 200,
+  "manifest": {
+   "mediaType": "application/vnd.docker.distribution.manifest.list.v2+json",
+   "config_mediaType": null,
+   "layers": [],
+   "descriptors": [
+    {
+     "digest": "sha256:92eedc292ff8",
+     "mediaType": "application/vnd.docker.distribution.manifest.v2+json",
+     "platform": {
+      "architecture": "amd64",
+      "os": "linux"
+     },
+     "annotations": null
+    },
+    {
+     "digest": "sha256:eaf37b0c1b7b",
+     "mediaType": "application/vnd.docker.distribution.manifest.v2+json",
+     "platform": {
+      "architecture": "arm64",
+      "os": "linux"
+     },
+     "annotations": null
+    },
+    {
+     "digest": "sha256:56663a2de46e",
+     "mediaType": "application/vnd.docker.distribution.manifest.v2+json",
+     "platform": {
+      "architecture": "arm",
+      "os": "linux",
+      "variant": "v6"
+     },
+     "annotations": null
+    },
+    {
+     "digest": "sha256:3fc27c96524b",
+     "mediaType": "application/vnd.docker.distribution.manifest.v2+json",
+     "platform": {
+      "architecture": "arm",
+      "os": "linux",
+      "variant": "v7"
+     },
+     "annotations": null
+    }
+   ]
+  },
+  "D_root": "sha256:2a13bb8d362c",
+  "D_arch": "sha256:92eedc292ff8",
+  "discovery": [
+   {
+    "kind": "sig_tag",
+    "target": "sha256:2a13bb8d362c",
+    "status": 200,
+    "layer_mediaTypes": [
+     "application/vnd.dev.cosign.simplesigning.v1+json"
+    ],
+    "annotations": null,
+    "descriptors": []
+   },
+   {
+    "kind": "att_tag",
+    "target": "sha256:2a13bb8d362c",
+    "status": 404
+   },
+   {
+    "kind": "referrers",
+    "target": "sha256:2a13bb8d362c",
+    "status": 200,
+    "layer_mediaTypes": [],
+    "annotations": null,
+    "descriptors": []
+   },
+   {
+    "kind": "sig_tag",
+    "target": "sha256:92eedc292ff8",
+    "status": 404
+   },
+   {
+    "kind": "att_tag",
+    "target": "sha256:92eedc292ff8",
+    "status": 404
+   },
+   {
+    "kind": "referrers",
+    "target": "sha256:92eedc292ff8",
+    "status": 200,
+    "layer_mediaTypes": [],
+    "annotations": null,
+    "descriptors": []
+   },
+   {
+    "kind": "referrers_tag",
+    "target": "sha256:2a13bb8d362c",
+    "status": 404
+   },
+   {
+    "kind": "referrers_tag",
+    "target": "sha256:92eedc292ff8",
+    "status": 404
+   }
+  ],
+  "transport_error": null
+ },
+ {
+  "chart": "gissilabs/vaultwarden",
+  "rank": 190,
+  "stratum": 1,
+  "phase": "pilot",
+  "raw_file": "data/raw/pilot/s1_r00190_gissilabs__vaultwarden.json",
+  "pipeline": {
+   "bucket": "eligible",
+   "class": "signed_attestation_only",
+   "track_a": false,
+   "reason": null
+  },
+  "detail_status": 200,
+  "containers_images": [
+   {
+    "name": "",
+    "image": "vaultwarden/server:1.37.2",
+    "whitelisted": false
+   }
+  ],
+  "chart_signed": false,
+  "signatures": null,
+  "primary_image": "vaultwarden/server:1.37.2",
+  "registry": "docker.io",
+  "owner": "vaultwarden",
+  "repository": "vaultwarden/server",
+  "tag": "1.37.2",
+  "manifest_status": 200,
+  "manifest": {
+   "mediaType": "application/vnd.oci.image.index.v1+json",
+   "config_mediaType": null,
+   "layers": [],
+   "descriptors": [
+    {
+     "digest": "sha256:5d326778c22f",
+     "mediaType": "application/vnd.oci.image.manifest.v1+json",
+     "platform": {
+      "architecture": "amd64",
+      "os": "linux"
+     },
+     "annotations": null
+    },
+    {
+     "digest": "sha256:4f14b0341552",
+     "mediaType": "application/vnd.oci.image.manifest.v1+json",
+     "platform": {
+      "architecture": "unknown",
+      "os": "unknown"
+     },
+     "annotations": {
+      "vnd.docker.reference.digest": "sha256:5d326778c22f063d093d6b0c9c766a28249561632266776f2c93132ab0ad3a80",
+      "vnd.docker.reference.type": "attestation-manifest"
+     }
+    },
+    {
+     "digest": "sha256:f89a6fd48a1d",
+     "mediaType": "application/vnd.oci.image.manifest.v1+json",
+     "platform": {
+      "architecture": "arm",
+      "os": "linux",
+      "variant": "v6"
+     },
+     "annotations": null
+    },
+    {
+     "digest": "sha256:5ce376da951a",
+     "mediaType": "application/vnd.oci.image.manifest.v1+json",
+     "platform": {
+      "architecture": "unknown",
+      "os": "unknown"
+     },
+     "annotations": {
+      "vnd.docker.reference.digest": "sha256:f89a6fd48a1df32c227700ae4c767566990596b91b20cca1b85ba5ea57eb3814",
+      "vnd.docker.reference.type": "attestation-manifest"
+     }
+    },
+    {
+     "digest": "sha256:236c4def6458",
+     "mediaType": "application/vnd.oci.image.manifest.v1+json",
+     "platform": {
+      "architecture": "arm64",
+      "os": "linux"
+     },
+     "annotations": null
+    },
+    {
+     "digest": "sha256:9d6f324f569b",
+     "mediaType": "application/vnd.oci.image.manifest.v1+json",
+     "platform": {
+      "architecture": "unknown",
+      "os": "unknown"
+     },
+     "annotations": {
+      "vnd.docker.reference.digest": "sha256:236c4def6458d960e42525f461b43cde950affa8a5473a1663f2a555e3c17496",
+      "vnd.docker.reference.type": "attestation-manifest"
+     }
+    },
+    {
+     "digest": "sha256:d05810ffe4d2",
+     "mediaType": "application/vnd.oci.image.manifest.v1+json",
+     "platform": {
+      "architecture": "arm",
+      "os": "linux",
+      "variant": "v7"
+     },
+     "annotations": null
+    },
+    {
+     "digest": "sha256:404d1e779d48",
+     "mediaType": "application/vnd.oci.image.manifest.v1+json",
+     "platform": {
+      "architecture": "unknown",
+      "os": "unknown"
+     },
+     "annotations": {
+      "vnd.docker.reference.digest": "sha256:d05810ffe4d21bc5e71c5820696ecd744be266aa137aada353569d59d3d9f3e6",
+      "vnd.docker.reference.type": "attestation-manifest"
+     }
+    }
+   ]
+  },
+  "D_root": "sha256:094b5689ed81",
+  "D_arch": "sha256:5d326778c22f",
+  "discovery": [
+   {
+    "kind": "sig_tag",
+    "target": "sha256:094b5689ed81",
+    "status": 404
+   },
+   {
+    "kind": "att_tag",
+    "target": "sha256:094b5689ed81",
+    "status": 404
+   },
+   {
+    "kind": "referrers",
+    "target": "sha256:094b5689ed81",
+    "status": 200,
+    "layer_mediaTypes": [],
+    "annotations": null,
+    "descriptors": [
+     {
+      "artifactType": "application/vnd.dev.sigstore.bundle.v0.3+json",
+      "annotations": {
+       "dev.sigstore.bundle.content": "dsse-envelope",
+       "dev.sigstore.bundle.predicateType": "https://slsa.dev/provenance/v1",
+       "org.opencontainers.image.created": "2026-08-22T12:21:22.967Z"
+      }
+     }
+    ]
+   },
+   {
+    "kind": "sig_tag",
+    "target": "sha256:5d326778c22f",
+    "status": 404
+   },
+   {
+    "kind": "att_tag",
+    "target": "sha256:5d326778c22f",
+    "status": 404
+   },
+   {
+    "kind": "referrers",
+    "target": "sha256:5d326778c22f",
+    "status": 200,
+    "layer_mediaTypes": [],
+    "annotations": null,
+    "descriptors": [
+     {
+      "artifactType": "application/vnd.docker.attestation.manifest.v1+json",
+      "annotations": null
+     }
+    ]
+   },
+   {
+    "kind": "referrers_tag",
+    "target": "sha256:094b5689ed81",
+    "status": 404
+   },
+   {
+    "kind": "referrers_tag",
+    "target": "sha256:5d326778c22f",
+    "status": 404
+   }
+  ],
+  "transport_error": null
+ },
+ {
+  "chart": "k8s-stuck-pod-cleaner/stuck-pod-cleaner",
+  "rank": 3118,
+  "stratum": 3,
+  "phase": "pilot",
+  "raw_file": "data/raw/pilot/s3_r03118_k8s-stuck-pod-cleaner__stuck-pod-cleaner.json",
+  "pipeline": {
+   "bucket": "eligible",
+   "class": "signed",
+   "track_a": false,
+   "reason": null
+  },
+  "detail_status": 200,
+  "containers_images": [
+   {
+    "name": "",
+    "image": "bitnami/kubectl:latest",
+    "whitelisted": false
+   }
+  ],
+  "chart_signed": true,
+  "signatures": [
+   "prov"
+  ],
+  "primary_image": "bitnami/kubectl:latest",
+  "registry": "docker.io",
+  "owner": "bitnami",
+  "repository": "bitnami/kubectl",
+  "tag": "latest",
+  "manifest_status": 200,
+  "manifest": {
+   "mediaType": "application/vnd.docker.distribution.manifest.list.v2+json",
+   "config_mediaType": null,
+   "layers": [],
+   "descriptors": [
+    {
+     "digest": "sha256:a839d8cd14bf",
+     "mediaType": "application/vnd.docker.distribution.manifest.v2+json",
+     "platform": {
+      "architecture": "amd64",
+      "os": "linux"
+     },
+     "annotations": null
+    },
+    {
+     "digest": "sha256:7a1a26787c7a",
+     "mediaType": "application/vnd.docker.distribution.manifest.v2+json",
+     "platform": {
+      "architecture": "arm64",
+      "os": "linux"
+     },
+     "annotations": null
+    }
+   ]
+  },
+  "D_root": "sha256:0f8dfc72d1fd",
+  "D_arch": "sha256:a839d8cd14bf",
+  "discovery": [
+   {
+    "kind": "sig_tag",
+    "target": "sha256:0f8dfc72d1fd",
+    "status": 200,
+    "layer_mediaTypes": [
+     "application/vnd.dev.cosign.simplesigning.v1+json"
+    ],
+    "annotations": null,
+    "descriptors": []
+   },
+   {
+    "kind": "att_tag",
+    "target": "sha256:0f8dfc72d1fd",
+    "status": 200,
+    "layer_mediaTypes": [
+     "application/vnd.dsse.envelope.v1+json"
+    ],
+    "annotations": {
+     "org.opencontainers.image.created": "2026-12-09T03:07:42Z"
+    },
+    "descriptors": []
+   },
+   {
+    "kind": "referrers",
+    "target": "sha256:0f8dfc72d1fd",
+    "status": 200,
+    "layer_mediaTypes": [],
+    "annotations": null,
+    "descriptors": [
+     {
+      "artifactType": "application/vnd.cncf.notary.signature",
+      "annotations": {
+       "io.cncf.notary.x509chain.thumbprint#S256": "[\"834446ca5d99386561b749d727e525857f57d9a66744af63fc1cb7c72762e08f\",\"70a39d1d5cf8d5a1ed70bbc5ac56093bad13c5297b37d96b51dd91e8cc6b3b16\",\"c441f330b33ac268745e3c1de70f4ba4c7659134e08425f47bc946ffb4812766\"]",
+       "org.opencontainers.image.created": "2026-12-09T03:06:30Z"
+      }
+     }
+    ]
+   },
+   {
+    "kind": "sig_tag",
+    "target": "sha256:a839d8cd14bf",
+    "status": 200,
+    "layer_mediaTypes": [
+     "application/vnd.dev.cosign.simplesigning.v1+json"
+    ],
+    "annotations": null,
+    "descriptors": []
+   },
+   {
+    "kind": "att_tag",
+    "target": "sha256:a839d8cd14bf",
+    "status": 404
+   },
+   {
+    "kind": "referrers",
+    "target": "sha256:a839d8cd14bf",
+    "status": 200,
+    "layer_mediaTypes": [],
+    "annotations": null,
+    "descriptors": [
+     {
+      "artifactType": "application/vnd.cncf.notary.signature",
+      "annotations": {
+       "io.cncf.notary.x509chain.thumbprint#S256": "[\"834446ca5d99386561b749d727e525857f57d9a66744af63fc1cb7c72762e08f\",\"70a39d1d5cf8d5a1ed70bbc5ac56093bad13c5297b37d96b51dd91e8cc6b3b16\",\"c441f330b33ac268745e3c1de70f4ba4c7659134e08425f47bc946ffb4812766\"]",
+       "org.opencontainers.image.created": "2026-12-09T03:06:30Z"
+      }
+     }
+    ]
+   },
+   {
+    "kind": "referrers_tag",
+    "target": "sha256:0f8dfc72d1fd",
+    "status": 200,
+    "layer_mediaTypes": [],
+    "annotations": null,
+    "descriptors": [
+     {
+      "artifactType": "application/vnd.cncf.notary.signature",
+      "annotations": {
+       "io.cncf.notary.x509chain.thumbprint#S256": "[\"834446ca5d99386561b749d727e525857f57d9a66744af63fc1cb7c72762e08f\",\"70a39d1d5cf8d5a1ed70bbc5ac56093bad13c5297b37d96b51dd91e8cc6b3b16\",\"c441f330b33ac268745e3c1de70f4ba4c7659134e08425f47bc946ffb4812766\"]",
+       "org.opencontainers.image.created": "2026-12-09T03:06:30Z"
+      }
+     }
+    ]
+   },
+   {
+    "kind": "referrers_tag",
+    "target": "sha256:a839d8cd14bf",
+    "status": 200,
+    "layer_mediaTypes": [],
+    "annotations": null,
+    "descriptors": [
+     {
+      "artifactType": "application/vnd.cncf.notary.signature",
+      "annotations": {
+       "io.cncf.notary.x509chain.thumbprint#S256": "[\"834446ca5d99386561b749d727e525857f57d9a66744af63fc1cb7c72762e08f\",\"70a39d1d5cf8d5a1ed70bbc5ac56093bad13c5297b37d96b51dd91e8cc6b3b16\",\"c441f330b33ac268745e3c1de70f4ba4c7659134e08425f47bc946ffb4812766\"]",
+       "org.opencontainers.image.created": "2026-12-09T03:06:30Z"
+      }
+     }
+    ]
+   }
+  ],
+  "transport_error": null
+ },
+ {
+  "chart": "cloudpirates-keycloak/keycloak",
+  "rank": 164,
+  "stratum": 1,
+  "phase": "pilot",
+  "raw_file": "data/raw/pilot/s1_r00164_cloudpirates-keycloak__keycloak.json",
+  "pipeline": {
+   "bucket": "eligible",
+   "class": "A1",
+   "track_a": true,
+   "reason": null
+  },
+  "detail_status": 200,
+  "containers_images": [
+   {
+    "name": "",
+    "image": "docker.io/postgres:18.0@sha256:073e7c8b84e2197f94c8083634640ab37105effe1bc853ca4d5fbece3219b0e8",
+    "whitelisted": false
+   },
+   {
+    "name": "",
+    "image": "docker.io/keycloak/keycloak:26.8.4@sha256:787cf57bff6f1b363a17e15bb87e08b9807159c67c22dc643cf794b740157504",
+    "whitelisted": false
+   },
+   {
+    "name": "",
+    "image": "postgres:19.0@sha256:4ea94de574c17f0372722806c949757050fbb1cd7648410fe45d6bba275cc00e",
+    "whitelisted": false
+   }
+  ],
+  "chart_signed": true,
+  "signatures": [
+   "cosign"
+  ],
+  "primary_image": "docker.io/postgres:18.0@sha256:073e7c8b84e2197f94c8083634640ab37105effe1bc853ca4d5fbece3219b0e8",
+  "registry": "docker.io",
+  "owner": "library",
+  "repository": "library/postgres",
+  "tag": "18.0",
+  "manifest_status": 200,
+  "manifest": {
+   "mediaType": "application/vnd.oci.image.index.v1+json",
+   "config_mediaType": null,
+   "layers": [],
+   "descriptors": [
+    {
+     "digest": "sha256:28f01a051c81",
+     "mediaType": "application/vnd.oci.image.manifest.v1+json",
+     "platform": {
+      "architecture": "amd64",
+      "os": "linux"
+     },
+     "annotations": {
+      "com.docker.official-images.bashbrew.arch": "amd64",
+      "org.opencontainers.image.base.digest": "sha256:c99c73388e005d98f2f131b15fa9389f2a8eec2888a35dc30455e5936467803b",
+      "org.opencontainers.image.base.name": "debian:trixie-slim",
+      "org.opencontainers.image.created": "2025-09-30T00:05:55Z",
+      "org.opencontainers.image.revision": "22ca5c8d8e4b37bece4d38dbce1a060583b5308a",
+      "org.opencontainers.image.source": "https://github.com/docker-library/postgres.git#22ca5c8d8e4b37bece4d38dbce1a060583b5308a:18/trixie",
+      "org.opencontainers.image.url": "https://hub.docker.com/_/postgres",
+      "org.opencontainers.image.version": "18.0"
+     }
+    },
+    {
+     "digest": "sha256:9cab9f583d73",
+     "mediaType": "application/vnd.oci.image.manifest.v1+json",
+     "platform": {
+      "architecture": "unknown",
+      "os": "unknown"
+     },
+     "annotations": {
+      "com.docker.official-images.bashbrew.arch": "amd64",
+      "vnd.docker.reference.digest": "sha256:28f01a051c819681a816dca282088111ade7c44f834dd83cfd044f0548d38c19",
+      "vnd.docker.reference.type": "attestation-manifest"
+     }
+    },
+    {
+     "digest": "sha256:0ab5598fe2ae",
+     "mediaType": "application/vnd.oci.image.manifest.v1+json",
+     "platform": {
+      "architecture": "arm",
+      "os": "linux",
+      "variant": "v5"
+     },
+     "annotations": {
+      "com.docker.official-images.bashbrew.arch": "arm32v5",
+      "org.opencontainers.image.base.digest": "sha256:47c31550b816ce8dced42d69a8ec2699ad89b6bd19330c58cf91eb41d314e90d",
+      "org.opencontainers.image.base.name": "debian:trixie-slim",
+      "org.opencontainers.image.created": "2025-09-30T00:25:32Z",
+      "org.opencontainers.image.revision": "22ca5c8d8e4b37bece4d38dbce1a060583b5308a",
+      "org.opencontainers.image.source": "https://github.com/docker-library/postgres.git#22ca5c8d8e4b37bece4d38dbce1a060583b5308a:18/trixie",
+      "org.opencontainers.image.url": "https://hub.docker.com/_/postgres",
+      "org.opencontainers.image.version": "18.0"
+     }
+    },
+    {
+     "digest": "sha256:b0bb62922809",
+     "mediaType": "application/vnd.oci.image.manifest.v1+json",
+     "platform": {
+      "architecture": "unknown",
+      "os": "unknown"
+     },
+     "annotations": {
+      "com.docker.official-images.bashbrew.arch": "arm32v5",
+      "vnd.docker.reference.digest": "sha256:0ab5598fe2ae08d502846cf24a01268cf5bda5e4ba392cf3fa50a5a037071af1",
+      "vnd.docker.reference.type": "attestation-manifest"
+     }
+    },
+    {
+     "digest": "sha256:617b696c8436",
+     "mediaType": "application/vnd.oci.image.manifest.v1+json",
+     "platform": {
+      "architecture": "arm",
+      "os": "linux",
+      "variant": "v7"
+     },
+     "annotations": {
+      "com.docker.official-images.bashbrew.arch": "arm32v7",
+      "org.opencontainers.image.base.digest": "sha256:0c584b86ce2d46b651c775fe93ebccdfaafab0da221ae74aa453de08f26ab63f",
+      "org.opencontainers.image.base.name": "debian:trixie-slim",
+      "org.opencontainers.image.created": "2025-09-30T00:26:50Z",
+      "org.opencontainers.image.revision": "22ca5c8d8e4b37bece4d38dbce1a060583b5308a",
+      "org.opencontainers.image.source": "https://github.com/docker-library/postgres.git#22ca5c8d8e4b37bece4d38dbce1a060583b5308a:18/trixie",
+      "org.opencontainers.image.url": "https://hub.docker.com/_/postgres",
+      "org.opencontainers.image.version": "18.0"
+     }
+    },
+    {
+     "digest": "sha256:31122b7e0018",
+     "mediaType": "application/vnd.oci.image.manifest.v1+json",
+     "platform": {
+      "architecture": "unknown",
+      "os": "unknown"
+     },
+     "annotations": {
+      "com.docker.official-images.bashbrew.arch": "arm32v7",
+      "vnd.docker.reference.digest": "sha256:617b696c843607e178085b3d52555d88fe11ae071d4c042e5974fb4fecf2f61a",
+      "vnd.docker.reference.type": "attestation-manifest"
+     }
+    },
+    {
+     "digest": "sha256:56712d2c76b8",
+     "mediaType": "application/vnd.oci.image.manifest.v1+json",
+     "platform": {
+      "architecture": "arm64",
+      "os": "linux",
+      "variant": "v8"
+     },
+     "annotations": {
+      "com.docker.official-images.bashbrew.arch": "arm64v8",
+      "org.opencontainers.image.base.digest": "sha256:c2242b938e28bd6f39c0372db589cfbb3a448fa593509f42ef887616e83d7047",
+      "org.opencontainers.image.base.name": "debian:trixie-slim",
+      "org.opencontainers.image.created": "2025-09-30T00:08:45Z",
+      "org.opencontainers.image.revision": "22ca5c8d8e4b37bece4d38dbce1a060583b5308a",
+      "org.opencontainers.image.source": "https://github.com/docker-library/postgres.git#22ca5c8d8e4b37bece4d38dbce1a060583b5308a:18/trixie",
+      "org.opencontainers.image.url": "https://hub.docker.com/_/postgres",
+      "org.opencontainers.image.version": "18.0"
+     }
+    },
+    {
+     "digest": "sha256:ec602853c2c2",
+     "mediaType": "application/vnd.oci.image.manifest.v1+json",
+     "platform": {
+      "architecture": "unknown",
+      "os": "unknown"
+     },
+     "annotations": {
+      "com.docker.official-images.bashbrew.arch": "arm64v8",
+      "vnd.docker.reference.digest": "sha256:56712d2c76b88a12a1729157ceb318756d5988748254d9fbd22fa80d0dbffa9d",
+      "vnd.docker.reference.type": "attestation-manifest"
+     }
+    },
+    {
+     "digest": "sha256:cdb16ede8343",
+     "mediaType": "application/vnd.oci.image.manifest.v1+json",
+     "platform": {
+      "architecture": "386",
+      "os": "linux"
+     },
+     "annotations": {
+      "com.docker.official-images.bashbrew.arch": "i386",
+      "org.opencontainers.image.base.digest": "sha256:670646445848e6e94f590170523edbf614da880abdc1ae23c98c9c9ba8f14180",
+      "org.opencontainers.image.base.name": "debian:trixie-slim",
+      "org.opencontainers.image.created": "2025-09-30T00:05:40Z",
+      "org.opencontainers.image.revision": "22ca5c8d8e4b37bece4d38dbce1a060583b5308a",
+      "org.opencontainers.image.source": "https://github.com/docker-library/postgres.git#22ca5c8d8e4b37bece4d38dbce1a060583b5308a:18/trixie",
+      "org.opencontainers.image.url": "https://hub.docker.com/_/postgres",
+      "org.opencontainers.image.version": "18.0"
+     }
+    },
+    {
+     "digest": "sha256:ce4c5334dc89",
+     "mediaType": "application/vnd.oci.image.manifest.v1+json",
+     "platform": {
+      "architecture": "unknown",
+      "os": "unknown"
+     },
+     "annotations": {
+      "com.docker.official-images.bashbrew.arch": "i386",
+      "vnd.docker.reference.digest": "sha256:cdb16ede83438364ee7e4f30052a1b9c8c3e30df43ccfb6b6028a524adcd6001",
+      "vnd.docker.reference.type": "attestation-manifest"
+     }
+    },
+    {
+     "digest": "sha256:47fcebf62d22",
+     "mediaType": "application/vnd.oci.image.manifest.v1+json",
+     "platform": {
+      "architecture": "ppc64le",
+      "os": "linux"
+     },
+     "annotations": {
+      "com.docker.official-images.bashbrew.arch": "ppc64le",
+      "org.opencontainers.image.base.digest": "sha256:0af3819116d12abaa82a4259c222c0913ffd80459475d66e5dcac1e9e8fbcb07",
+      "org.opencontainers.image.base.name": "debian:trixie-slim",
+      "org.opencontainers.image.created": "2025-09-30T08:50:48Z",
+      "org.opencontainers.image.revision": "22ca5c8d8e4b37bece4d38dbce1a060583b5308a",
+      "org.opencontainers.image.source": "https://github.com/docker-library/postgres.git#22ca5c8d8e4b37bece4d38dbce1a060583b5308a:18/trixie",
+      "org.opencontainers.image.url": "https://hub.docker.com/_/postgres",
+      "org.opencontainers.image.version": "18.0"
+     }
+    },
+    {
+     "digest": "sha256:aec30b439e4c",
+     "mediaType": "application/vnd.oci.image.manifest.v1+json",
+     "platform": {
+      "architecture": "unknown",
+      "os": "unknown"
+     },
+     "annotations": {
+      "com.docker.official-images.bashbrew.arch": "ppc64le",
+      "vnd.docker.reference.digest": "sha256:47fcebf62d2223703aa35cf64ec767a165f427f12160893c18fa267a64097729",
+      "vnd.docker.reference.type": "attestation-manifest"
+     }
+    },
+    {
+     "digest": "sha256:b29889da1235",
+     "mediaType": "application/vnd.oci.image.manifest.v1+json",
+     "platform": {
+      "architecture": "riscv64",
+      "os": "linux"
+     },
+     "annotations": {
+      "com.docker.official-images.bashbrew.arch": "riscv64",
+      "org.opencontainers.image.base.digest": "sha256:9cdf7ab7caccd0481a1302ea1ea28ee1be3caaf8f84fe54841bb6fba9c04b765",
+      "org.opencontainers.image.base.name": "debian:trixie-slim",
+      "org.opencontainers.image.created": "2025-09-30T22:20:33Z",
+      "org.opencontainers.image.revision": "22ca5c8d8e4b37bece4d38dbce1a060583b5308a",
+      "org.opencontainers.image.source": "https://github.com/docker-library/postgres.git#22ca5c8d8e4b37bece4d38dbce1a060583b5308a:18/trixie",
+      "org.opencontainers.image.url": "https://hub.docker.com/_/postgres",
+      "org.opencontainers.image.version": "18.0"
+     }
+    },
+    {
+     "digest": "sha256:deab2f02eeea",
+     "mediaType": "application/vnd.oci.image.manifest.v1+json",
+     "platform": {
+      "architecture": "unknown",
+      "os": "unknown"
+     },
+     "annotations": {
+      "com.docker.official-images.bashbrew.arch": "riscv64",
+      "vnd.docker.reference.digest": "sha256:b29889da1235dc2acab6f3e2c0c9f30363be9d3e0ef3a8214da16ef2b04edb42",
+      "vnd.docker.reference.type": "attestation-manifest"
+     }
+    },
+    {
+     "digest": "sha256:479f701cd9ea",
+     "mediaType": "application/vnd.oci.image.manifest.v1+json",
+     "platform": {
+      "architecture": "s390x",
+      "os": "linux"
+     },
+     "annotations": {
+      "com.docker.official-images.bashbrew.arch": "s390x",
+      "org.opencontainers.image.base.digest": "sha256:f2dca363fd61007b4b4af2bc05ccadfd86a52db1c693f78546883f092964dfeb",
+      "org.opencontainers.image.base.name": "debian:trixie-slim",
+      "org.opencontainers.image.created": "2025-09-30T08:05:12Z",
+      "org.opencontainers.image.revision": "22ca5c8d8e4b37bece4d38dbce1a060583b5308a",
+      "org.opencontainers.image.source": "https://github.com/docker-library/postgres.git#22ca5c8d8e4b37bece4d38dbce1a060583b5308a:18/trixie",
+      "org.opencontainers.image.url": "https://hub.docker.com/_/postgres",
+      "org.opencontainers.image.version": "18.0"
+     }
+    },
+    {
+     "digest": "sha256:7a7f65f6503c",
+     "mediaType": "application/vnd.oci.image.manifest.v1+json",
+     "platform": {
+      "architecture": "unknown",
+      "os": "unknown"
+     },
+     "annotations": {
+      "com.docker.official-images.bashbrew.arch": "s390x",
+      "vnd.docker.reference.digest": "sha256:479f701cd9ea7701460ca3a5cf0ba13820e807f63d5c32b5e860e45c2676b7e8",
+      "vnd.docker.reference.type": "attestation-manifest"
+     }
+    }
+   ]
+  },
+  "D_root": "sha256:073e7c8b84e2",
+  "D_arch": "sha256:28f01a051c81",
+  "discovery": [
+   {
+    "kind": "sig_tag",
+    "target": "sha256:073e7c8b84e2",
+    "status": 404
+   },
+   {
+    "kind": "att_tag",
+    "target": "sha256:073e7c8b84e2",
+    "status": 404
+   },
+   {
+    "kind": "referrers",
+    "target": "sha256:073e7c8b84e2",
+    "status": 200,
+    "layer_mediaTypes": [],
+    "annotations": null,
+    "descriptors": []
+   },
+   {
+    "kind": "sig_tag",
+    "target": "sha256:28f01a051c81",
+    "status": 404
+   },
+   {
+    "kind": "att_tag",
+    "target": "sha256:28f01a051c81",
+    "status": 404
+   },
+   {
+    "kind": "referrers",
+    "target": "sha256:28f01a051c81",
+    "status": 200,
+    "layer_mediaTypes": [],
+    "annotations": null,
+    "descriptors": []
+   },
+   {
+    "kind": "referrers_tag",
+    "target": "sha256:073e7c8b84e2",
+    "status": 404
+   },
+   {
+    "kind": "referrers_tag",
+    "target": "sha256:28f01a051c81",
+    "status": 404
+   }
+  ],
+  "transport_error": null
+ },
+ {
+  "chart": "polyaxon/agent",
+  "rank": 10993,
+  "stratum": 4,
+  "phase": "pilot",
+  "raw_file": "data/raw/pilot/s4_r10993_polyaxon__agent.json",
+  "pipeline": {
+   "bucket": "eligible",
+   "class": "A1",
+   "track_a": true,
+   "reason": null
+  },
+  "detail_status": 200,
+  "containers_images": [
+   {
+    "name": "",
+    "image": "polyaxon/polyaxon-agent:2.23.0",
+    "whitelisted": false
+   },
+   {
+    "name": "",
+    "image": "polyaxon/polyaxon-operator:2.23.0",
+    "whitelisted": false
+   },
+   {
+    "name": "",
+    "image": "polyaxon/polyaxon-streams:2.23.0",
+    "whitelisted": false
+   }
+  ],
+  "chart_signed": false,
+  "signatures": null,
+  "primary_image": "polyaxon/polyaxon-agent:2.23.0",
+  "registry": "docker.io",
+  "owner": "polyaxon",
+  "repository": "polyaxon/polyaxon-agent",
+  "tag": "2.23.0",
+  "manifest_status": 200,
+  "manifest": {
+   "mediaType": "application/vnd.oci.image.index.v1+json",
+   "config_mediaType": null,
+   "layers": [],
+   "descriptors": [
+    {
+     "digest": "sha256:bd777232afa5",
+     "mediaType": "application/vnd.oci.image.manifest.v1+json",
+     "platform": {
+      "architecture": "amd64",
+      "os": "linux"
+     },
+     "annotations": null
+    },
+    {
+     "digest": "sha256:4f72ece8e623",
+     "mediaType": "application/vnd.oci.image.manifest.v1+json",
+     "platform": {
+      "architecture": "arm64",
+      "os": "linux"
+     },
+     "annotations": null
+    },
+    {
+     "digest": "sha256:5003a4421734",
+     "mediaType": "application/vnd.oci.image.manifest.v1+json",
+     "platform": {
+      "architecture": "unknown",
+      "os": "unknown"
+     },
+     "annotations": {
+      "vnd.docker.reference.digest": "sha256:bd777232afa50fbe6e5bc13a1257378bcaeb52fb8ddc0b962c9556556b3cfa7e",
+      "vnd.docker.reference.type": "attestation-manifest"
+     }
+    },
+    {
+     "digest": "sha256:a41ee1a65ea6",
+     "mediaType": "application/vnd.oci.image.manifest.v1+json",
+     "platform": {
+      "architecture": "unknown",
+      "os": "unknown"
+     },
+     "annotations": {
+      "vnd.docker.reference.digest": "sha256:4f72ece8e623d2f4cbe549bf035549974b8f7d241d21f386ec857508df394002",
+      "vnd.docker.reference.type": "attestation-manifest"
+     }
+    }
+   ]
+  },
+  "D_root": "sha256:3c2ccec94af3",
+  "D_arch": "sha256:bd777232afa5",
+  "discovery": [
+   {
+    "kind": "sig_tag",
+    "target": "sha256:3c2ccec94af3",
+    "status": 404
+   },
+   {
+    "kind": "att_tag",
+    "target": "sha256:3c2ccec94af3",
+    "status": 404
+   },
+   {
+    "kind": "referrers",
+    "target": "sha256:3c2ccec94af3",
+    "status": 200,
+    "layer_mediaTypes": [],
+    "annotations": null,
+    "descriptors": []
+   },
+   {
+    "kind": "sig_tag",
+    "target": "sha256:bd777232afa5",
+    "status": 404
+   },
+   {
+    "kind": "att_tag",
+    "target": "sha256:bd777232afa5",
+    "status": 404
+   },
+   {
+    "kind": "referrers",
+    "target": "sha256:bd777232afa5",
+    "status": 200,
+    "layer_mediaTypes": [],
+    "annotations": null,
+    "descriptors": [
+     {
+      "artifactType": "application/vnd.docker.attestation.manifest.v1+json",
+      "annotations": null
+     }
+    ]
+   },
+   {
+    "kind": "referrers_tag",
+    "target": "sha256:3c2ccec94af3",
+    "status": 404
+   },
+   {
+    "kind": "referrers_tag",
+    "target": "sha256:bd777232afa5",
+    "status": 404
+   }
+  ],
+  "transport_error": null
+ },
+ {
+  "chart": "airflow-helm/airflow",
+  "rank": 88,
+  "stratum": 1,
+  "phase": "pilot",
+  "raw_file": "data/raw/pilot/s1_r00088_airflow-helm__airflow.json",
+  "pipeline": {
+   "bucket": "eligible",
+   "class": "A1",
+   "track_a": true,
+   "reason": null
+  },
+  "detail_status": 200,
+  "containers_images": [
+   {
+    "name": "",
+    "image": "apache/airflow:2.8.4-python3.9",
+    "whitelisted": false
+   },
+   {
+    "name": "",
+    "image": "ghcr.io/airflow-helm/pgbouncer:1.22.1-patch.0",
+    "whitelisted": false
+   },
+   {
+    "name": "",
+    "image": "ghcr.io/airflow-helm/postgresql-bitnami:11.22-patch.0",
+    "whitelisted": false
+   },
+   {
+    "name": "",
+    "image": "docker.io/bitnami/redis:6.2.14-debian-12-r17",
+    "whitelisted": false
+   }
+  ],
+  "chart_signed": false,
+  "signatures": null,
+  "primary_image": "apache/airflow:2.8.4-python3.9",
+  "registry": "docker.io",
+  "owner": "apache",
+  "repository": "apache/airflow",
+  "tag": "2.8.4-python3.9",
+  "manifest_status": 200,
+  "manifest": {
+   "mediaType": "application/vnd.oci.image.index.v1+json",
+   "config_mediaType": null,
+   "layers": [],
+   "descriptors": [
+    {
+     "digest": "sha256:e9c32935c7b5",
+     "mediaType": "application/vnd.oci.image.manifest.v1+json",
+     "platform": {
+      "architecture": "amd64",
+      "os": "linux"
+     },
+     "annotations": null
+    },
+    {
+     "digest": "sha256:af548983b49f",
+     "mediaType": "application/vnd.oci.image.manifest.v1+json",
+     "platform": {
+      "architecture": "unknown",
+      "os": "unknown"
+     },
+     "annotations": {
+      "vnd.docker.reference.digest": "sha256:e9c32935c7b57b4c6ba2c75bc56aff90139e9c39cea0659f03ca930e500451c8",
+      "vnd.docker.reference.type": "attestation-manifest"
+     }
+    },
+    {
+     "digest": "sha256:b31337fcb998",
+     "mediaType": "application/vnd.oci.image.manifest.v1+json",
+     "platform": {
+      "architecture": "arm64",
+      "os": "linux"
+     },
+     "annotations": null
+    },
+    {
+     "digest": "sha256:29a2f08726ee",
+     "mediaType": "application/vnd.oci.image.manifest.v1+json",
+     "platform": {
+      "architecture": "unknown",
+      "os": "unknown"
+     },
+     "annotations": {
+      "vnd.docker.reference.digest": "sha256:b31337fcb99863fa6a6d937b22071a0007fcbcc7a4a8ae1678747b0b482b2820",
+      "vnd.docker.reference.type": "attestation-manifest"
+     }
+    }
+   ]
+  },
+  "D_root": "sha256:64e58748b6b9",
+  "D_arch": "sha256:e9c32935c7b5",
+  "discovery": [
+   {
+    "kind": "sig_tag",
+    "target": "sha256:64e58748b6b9",
+    "status": 404
+   },
+   {
+    "kind": "att_tag",
+    "target": "sha256:64e58748b6b9",
+    "status": 404
+   },
+   {
+    "kind": "referrers",
+    "target": "sha256:64e58748b6b9",
+    "status": 200,
+    "layer_mediaTypes": [],
+    "annotations": null,
+    "descriptors": []
+   },
+   {
+    "kind": "sig_tag",
+    "target": "sha256:e9c32935c7b5",
+    "status": 404
+   },
+   {
+    "kind": "att_tag",
+    "target": "sha256:e9c32935c7b5",
+    "status": 404
+   },
+   {
+    "kind": "referrers",
+    "target": "sha256:e9c32935c7b5",
+    "status": 200,
+    "layer_mediaTypes": [],
+    "annotations": null,
+    "descriptors": []
+   },
+   {
+    "kind": "referrers_tag",
+    "target": "sha256:64e58748b6b9",
+    "status": 404
+   },
+   {
+    "kind": "referrers_tag",
+    "target": "sha256:e9c32935c7b5",
+    "status": 404
+   }
+  ],
+  "transport_error": null
+ },
+ {
+  "chart": "saam-helm-test/test-helm-app2",
+  "rank": 18646,
+  "stratum": 4,
+  "phase": "pilot",
+  "raw_file": "data/raw/pilot/s4_r18646_saam-helm-test__test-helm-app2.json",
+  "pipeline": {
+   "bucket": "eligible",
+   "class": "A2",
+   "track_a": true,
+   "reason": null
+  },
+  "detail_status": 200,
+  "containers_images": [
+   {
+    "name": "",
+    "image": "asdkant/fastapi-hello-world:latest",
+    "whitelisted": false
+   }
+  ],
+  "chart_signed": false,
+  "signatures": null,
+  "primary_image": "asdkant/fastapi-hello-world:latest",
+  "registry": "docker.io",
+  "owner": "asdkant",
+  "repository": "asdkant/fastapi-hello-world",
+  "tag": "latest",
+  "manifest_status": 200,
+  "manifest": {
+   "mediaType": "application/vnd.docker.distribution.manifest.v2+json",
+   "config_mediaType": "application/vnd.docker.container.image.v1+json",
+   "layers": [
+    "application/vnd.docker.image.rootfs.diff.tar.gzip",
+    "application/vnd.docker.image.rootfs.diff.tar.gzip",
+    "application/vnd.docker.image.rootfs.diff.tar.gzip",
+    "application/vnd.docker.image.rootfs.diff.tar.gzip",
+    "application/vnd.docker.image.rootfs.diff.tar.gzip",
+    "application/vnd.docker.image.rootfs.diff.tar.gzip",
+    "application/vnd.docker.image.rootfs.diff.tar.gzip",
+    "application/vnd.docker.image.rootfs.diff.tar.gzip",
+    "application/vnd.docker.image.rootfs.diff.tar.gzip",
+    "application/vnd.docker.image.rootfs.diff.tar.gzip",
+    "application/vnd.docker.image.rootfs.diff.tar.gzip",
+    "application/vnd.docker.image.rootfs.diff.tar.gzip",
+    "application/vnd.docker.image.rootfs.diff.tar.gzip",
+    "application/vnd.docker.image.rootfs.diff.tar.gzip",
+    "application/vnd.docker.image.rootfs.diff.tar.gzip",
+    "application/vnd.docker.image.rootfs.diff.tar.gzip",
+    "application/vnd.docker.image.rootfs.diff.tar.gzip",
+    "application/vnd.docker.image.rootfs.diff.tar.gzip",
+    "application/vnd.docker.image.rootfs.diff.tar.gzip"
+   ],
+   "descriptors": []
+  },
+  "D_root": "sha256:a23d8bf7c885",
+  "D_arch": "sha256:a23d8bf7c885",
+  "discovery": [
+   {
+    "kind": "sig_tag",
+    "target": "sha256:a23d8bf7c885",
+    "status": 404
+   },
+   {
+    "kind": "att_tag",
+    "target": "sha256:a23d8bf7c885",
+    "status": 404
+   },
+   {
+    "kind": "referrers",
+    "target": "sha256:a23d8bf7c885",
+    "status": 200,
+    "layer_mediaTypes": [],
+    "annotations": null,
+    "descriptors": []
+   },
+   {
+    "kind": "referrers_tag",
+    "target": "sha256:a23d8bf7c885",
+    "status": 404
+   }
+  ],
+  "transport_error": null
+ },
+ {
+  "chart": "oada/oada",
+  "rank": 2788,
+  "stratum": 3,
+  "phase": "pilot",
+  "raw_file": "data/raw/pilot/s3_r02788_oada__oada.json",
+  "pipeline": {
+   "bucket": "eligible",
+   "class": "A2",
+   "track_a": true,
+   "reason": null
+  },
+  "detail_status": 200,
+  "containers_images": [
+   {
+    "name": "",
+    "image": "groundnuty/k8s-wait-for:no-root-v2.0",
+    "whitelisted": false
+   },
+   {
+    "name": "",
+    "image": "oada/auth:4.0.0",
+    "whitelisted": false
+   },
+   {
+    "name": "",
+    "image": "oada/http-handler:4.0.0",
+    "whitelisted": false
+   },
+   {
+    "name": "",
+    "image": "oada/rev-graph-update:4.0.0",
+    "whitelisted": false
+   },
+   {
+    "name": "",
+    "image": "oada/shares:4.0.0",
+    "whitelisted": false
+   },
+   {
+    "name": "",
+    "image": "oada/sync-handler:4.0.0",
+    "whitelisted": false
+   },
+   {
+    "name": "",
+    "image": "oada/users:4.0.0",
+    "whitelisted": false
+   },
+   {
+    "name": "",
+    "image": "oada/webhooks:4.0.0",
+    "whitelisted": false
+   },
+   {
+    "name": "",
+    "image": "oada/well-known:4.0.0",
+    "whitelisted": false
+   },
+   {
+    "name": "",
+    "image": "oada/write-handler:4.0.0",
+    "whitelisted": false
+   }
+  ],
+  "chart_signed": false,
+  "signatures": null,
+  "primary_image": "groundnuty/k8s-wait-for:no-root-v2.0",
+  "registry": "docker.io",
+  "owner": "groundnuty",
+  "repository": "groundnuty/k8s-wait-for",
+  "tag": "no-root-v2.0",
+  "manifest_status": 200,
+  "manifest": {
+   "mediaType": "application/vnd.docker.distribution.manifest.list.v2+json",
+   "config_mediaType": null,
+   "layers": [],
+   "descriptors": [
+    {
+     "digest": "sha256:ed792862fe22",
+     "mediaType": "application/vnd.docker.distribution.manifest.v2+json",
+     "platform": {
+      "architecture": "arm64",
+      "os": "linux"
+     },
+     "annotations": null
+    },
+    {
+     "digest": "sha256:4ee0b0985a23",
+     "mediaType": "application/vnd.docker.distribution.manifest.v2+json",
+     "platform": {
+      "architecture": "amd64",
+      "os": "linux"
+     },
+     "annotations": null
+    }
+   ]
+  },
+  "D_root": "sha256:a26d3d3f6e1c",
+  "D_arch": "sha256:4ee0b0985a23",
+  "discovery": [
+   {
+    "kind": "sig_tag",
+    "target": "sha256:a26d3d3f6e1c",
+    "status": 404
+   },
+   {
+    "kind": "att_tag",
+    "target": "sha256:a26d3d3f6e1c",
+    "status": 404
+   },
+   {
+    "kind": "referrers",
+    "target": "sha256:a26d3d3f6e1c",
+    "status": 200,
+    "layer_mediaTypes": [],
+    "annotations": null,
+    "descriptors": []
+   },
+   {
+    "kind": "sig_tag",
+    "target": "sha256:4ee0b0985a23",
+    "status": 404
+   },
+   {
+    "kind": "att_tag",
+    "target": "sha256:4ee0b0985a23",
+    "status": 404
+   },
+   {
+    "kind": "referrers",
+    "target": "sha256:4ee0b0985a23",
+    "status": 200,
+    "layer_mediaTypes": [],
+    "annotations": null,
+    "descriptors": []
+   },
+   {
+    "kind": "referrers_tag",
+    "target": "sha256:a26d3d3f6e1c",
+    "status": 404
+   },
+   {
+    "kind": "referrers_tag",
+    "target": "sha256:4ee0b0985a23",
+    "status": 404
+   }
+  ],
+  "transport_error": null
+ },
+ {
+  "chart": "geek-cookbook/zwavejs2mqtt",
+  "rank": 3261,
+  "stratum": 3,
+  "phase": "pilot",
+  "raw_file": "data/raw/pilot/s3_r03261_geek-cookbook__zwavejs2mqtt.json",
+  "pipeline": {
+   "bucket": "eligible",
+   "class": "A2",
+   "track_a": true,
+   "reason": null
+  },
+  "detail_status": 200,
+  "containers_images": [
+   {
+    "name": "",
+    "image": "zwavejs/zwavejs2mqtt:5.0.2",
+    "whitelisted": false
+   }
+  ],
+  "chart_signed": false,
+  "signatures": null,
+  "primary_image": "zwavejs/zwavejs2mqtt:5.0.2",
+  "registry": "docker.io",
+  "owner": "zwavejs",
+  "repository": "zwavejs/zwavejs2mqtt",
+  "tag": "5.0.2",
+  "manifest_status": 200,
+  "manifest": {
+   "mediaType": "application/vnd.docker.distribution.manifest.list.v2+json",
+   "config_mediaType": null,
+   "layers": [],
+   "descriptors": [
+    {
+     "digest": "sha256:0f96f7aa52ff",
+     "mediaType": "application/vnd.docker.distribution.manifest.v2+json",
+     "platform": {
+      "architecture": "arm64",
+      "os": "linux"
+     },
+     "annotations": null
+    },
+    {
+     "digest": "sha256:55b1d466c276",
+     "mediaType": "application/vnd.docker.distribution.manifest.v2+json",
+     "platform": {
+      "architecture": "amd64",
+      "os": "linux"
+     },
+     "annotations": null
+    },
+    {
+     "digest": "sha256:3706732ec079",
+     "mediaType": "application/vnd.docker.distribution.manifest.v2+json",
+     "platform": {
+      "architecture": "arm",
+      "os": "linux",
+      "variant": "v6"
+     },
+     "annotations": null
+    },
+    {
+     "digest": "sha256:5abce0d98f19",
+     "mediaType": "application/vnd.docker.distribution.manifest.v2+json",
+     "platform": {
+      "architecture": "arm",
+      "os": "linux",
+      "variant": "v7"
+     },
+     "annotations": null
+    }
+   ]
+  },
+  "D_root": "sha256:15a6040fb468",
+  "D_arch": "sha256:55b1d466c276",
+  "discovery": [
+   {
+    "kind": "sig_tag",
+    "target": "sha256:15a6040fb468",
+    "status": 404
+   },
+   {
+    "kind": "att_tag",
+    "target": "sha256:15a6040fb468",
+    "status": 404
+   },
+   {
+    "kind": "referrers",
+    "target": "sha256:15a6040fb468",
+    "status": 200,
+    "layer_mediaTypes": [],
+    "annotations": null,
+    "descriptors": []
+   },
+   {
+    "kind": "sig_tag",
+    "target": "sha256:55b1d466c276",
+    "status": 404
+   },
+   {
+    "kind": "att_tag",
+    "target": "sha256:55b1d466c276",
+    "status": 404
+   },
+   {
+    "kind": "referrers",
+    "target": "sha256:55b1d466c276",
+    "status": 200,
+    "layer_mediaTypes": [],
+    "annotations": null,
+    "descriptors": []
+   },
+   {
+    "kind": "referrers_tag",
+    "target": "sha256:15a6040fb468",
+    "status": 404
+   },
+   {
+    "kind": "referrers_tag",
+    "target": "sha256:55b1d466c276",
+    "status": 404
+   }
+  ],
+  "transport_error": null
+ },
+ {
+  "chart": "quench-polaris/polaris",
+  "rank": 8881,
+  "stratum": 4,
+  "phase": "pilot",
+  "raw_file": "data/raw/pilot/s4_r08881_quench-polaris__polaris.json",
+  "pipeline": {
+   "bucket": "non_docker_registry",
+   "class": null,
+   "track_a": null,
+   "reason": null
+  },
+  "detail_status": 200,
+  "containers_images": [
+   {
+    "name": "polaris",
+    "image": "ghcr.io/quenchworks/images/polaris@sha256:99f51f08dcdbf4cbd46e19722f4ae947d09cfadb78f95363ccf9ad78b282d928",
+    "whitelisted": false
+   }
+  ],
+  "chart_signed": true,
+  "signatures": [
+   "cosign"
+  ],
+  "primary_image": "ghcr.io/quenchworks/images/polaris@sha256:99f51f08dcdbf4cbd46e19722f4ae947d09cfadb78f95363ccf9ad78b282d928",
+  "registry": "ghcr.io",
+  "owner": "quenchworks",
+  "repository": "quenchworks/images/polaris",
+  "tag": null,
+  "manifest_status": null,
+  "manifest": null,
+  "D_root": "",
+  "D_arch": "",
+  "discovery": [],
+  "transport_error": null
+ },
+ {
+  "chart": "aegis-oci-ghcr/aegis",
+  "rank": 4316,
+  "stratum": 3,
+  "phase": "pilot",
+  "raw_file": "data/raw/pilot/s3_r04316_aegis-oci-ghcr__aegis.json",
+  "pipeline": {
+   "bucket": "non_docker_registry",
+   "class": null,
+   "track_a": null,
+   "reason": null
+  },
+  "detail_status": 200,
+  "containers_images": [
+   {
+    "name": "aegis-agent",
+    "image": "ghcr.io/velikey/aegis-agent:0.1.0",
+    "whitelisted": true
+   },
+   {
+    "name": "aegis-control-plane",
+    "image": "ghcr.io/velikey/aegis-control-plane:0.1.0",
+    "whitelisted": true
+   }
+  ],
+  "chart_signed": false,
+  "signatures": null,
+  "primary_image": "ghcr.io/velikey/aegis-agent:0.1.0",
+  "registry": "ghcr.io",
+  "owner": "velikey",
+  "repository": "velikey/aegis-agent",
+  "tag": "0.1.0",
+  "manifest_status": null,
+  "manifest": null,
+  "D_root": "",
+  "D_arch": "",
+  "discovery": [],
+  "transport_error": null
+ },
+ {
+  "chart": "stackable-kafka-operator/kafka-operator",
+  "rank": 1047,
+  "stratum": 2,
+  "phase": "pilot",
+  "raw_file": "data/raw/pilot/s2_r01047_stackable-kafka-operator__kafka-operator.json",
+  "pipeline": {
+   "bucket": "non_docker_registry",
+   "class": null,
+   "track_a": null,
+   "reason": null
+  },
+  "detail_status": 200,
+  "containers_images": [
+   {
+    "name": "",
+    "image": "oci.stackable.tech/sdp/kafka-operator:26.11.0",
+    "whitelisted": false
+   }
+  ],
+  "chart_signed": true,
+  "signatures": [
+   "cosign"
+  ],
+  "primary_image": "oci.stackable.tech/sdp/kafka-operator:26.11.0",
+  "registry": "oci.stackable.tech",
+  "owner": "sdp",
+  "repository": "sdp/kafka-operator",
+  "tag": "26.11.0",
+  "manifest_status": null,
+  "manifest": null,
+  "D_root": "",
+  "D_arch": "",
+  "discovery": [],
+  "transport_error": null
+ },
+ {
+  "chart": "prometheus-community/prometheus-operator-crds",
+  "rank": 138,
+  "stratum": 1,
+  "phase": "pilot",
+  "raw_file": "data/raw/pilot/s1_r00138_prometheus-community__prometheus-operator-crds.json",
+  "pipeline": {
+   "bucket": "chart_no_indexed_images",
+   "class": null,
+   "track_a": null,
+   "reason": null
+  },
+  "detail_status": 200,
+  "containers_images": null,
+  "chart_signed": true,
+  "signatures": [
+   "prov"
+  ],
+  "primary_image": null,
+  "registry": null,
+  "owner": null,
+  "repository": null,
+  "tag": null,
+  "manifest_status": null,
+  "manifest": null,
+  "D_root": "",
+  "D_arch": "",
+  "discovery": [],
+  "transport_error": null
+ },
+ {
+  "chart": "wyrihaximusnet/redirect",
+  "rank": 2984,
+  "stratum": 3,
+  "phase": "pilot",
+  "raw_file": "data/raw/pilot/s3_r02984_wyrihaximusnet__redirect.json",
+  "pipeline": {
+   "bucket": "chart_no_indexed_images",
+   "class": null,
+   "track_a": null,
+   "reason": null
+  },
+  "detail_status": 200,
+  "containers_images": null,
+  "chart_signed": false,
+  "signatures": null,
+  "primary_image": null,
+  "registry": null,
+  "owner": null,
+  "repository": null,
+  "tag": null,
+  "manifest_status": null,
+  "manifest": null,
+  "D_root": "",
+  "D_arch": "",
+  "discovery": [],
+  "transport_error": null
+ },
+ {
+  "chart": "kubmeta/blackfire",
+  "rank": 3306,
+  "stratum": 3,
+  "phase": "pilot",
+  "raw_file": "data/raw/pilot/s3_r03306_kubmeta__blackfire.json",
+  "pipeline": {
+   "bucket": "chart_no_indexed_images",
+   "class": null,
+   "track_a": null,
+   "reason": null
+  },
+  "detail_status": 200,
+  "containers_images": null,
+  "chart_signed": false,
+  "signatures": null,
+  "primary_image": null,
+  "registry": null,
+  "owner": null,
+  "repository": null,
+  "tag": null,
+  "manifest_status": null,
+  "manifest": null,
+  "D_root": "",
+  "D_arch": "",
+  "discovery": [],
+  "transport_error": null
+ },
+ {
+  "chart": "bitnami/clickhouse",
+  "rank": 156,
+  "stratum": 1,
+  "phase": "pilot",
+  "raw_file": "data/raw/pilot/s1_r00156_bitnami__clickhouse.json",
+  "pipeline": {
+   "bucket": "image_or_tag_not_found_404",
+   "class": null,
+   "track_a": null,
+   "reason": null
+  },
+  "detail_status": 200,
+  "containers_images": [
+   {
+    "name": "",
+    "image": "docker.io/bitnami/clickhouse-keeper:25.7.5-debian-12-r0",
+    "whitelisted": false
+   },
+   {
+    "name": "",
+    "image": "docker.io/bitnami/clickhouse:25.7.5-debian-12-r0",
+    "whitelisted": false
+   }
+  ],
+  "chart_signed": false,
+  "signatures": null,
+  "primary_image": "docker.io/bitnami/clickhouse-keeper:25.7.5-debian-12-r0",
+  "registry": "docker.io",
+  "owner": "bitnami",
+  "repository": "bitnami/clickhouse-keeper",
+  "tag": "25.7.5-debian-12-r0",
+  "manifest_status": 404,
+  "manifest": null,
+  "D_root": "",
+  "D_arch": "",
+  "discovery": [],
+  "transport_error": null
+ },
+ {
+  "chart": "bitnami/kong",
+  "rank": 492,
+  "stratum": 2,
+  "phase": "pilot",
+  "raw_file": "data/raw/pilot/s2_r00492_bitnami__kong.json",
+  "pipeline": {
+   "bucket": "image_or_tag_not_found_404",
+   "class": null,
+   "track_a": null,
+   "reason": null
+  },
+  "detail_status": 200,
+  "containers_images": [
+   {
+    "name": "",
+    "image": "docker.io/bitnami/kong:3.9.1-debian-12-r10",
+    "whitelisted": false
+   },
+   {
+    "name": "",
+    "image": "docker.io/bitnami/kong-ingress-controller:3.5.1-debian-12-r3",
+    "whitelisted": false
+   },
+   {
+    "name": "",
+    "image": "docker.io/bitnami/postgresql:17.6.0-debian-12-r4",
+    "whitelisted": false
+   }
+  ],
+  "chart_signed": false,
+  "signatures": null,
+  "primary_image": "docker.io/bitnami/kong:3.9.1-debian-12-r10",
+  "registry": "docker.io",
+  "owner": "bitnami",
+  "repository": "bitnami/kong",
+  "tag": "3.9.1-debian-12-r10",
+  "manifest_status": 404,
+  "manifest": null,
+  "D_root": "",
+  "D_arch": "",
+  "discovery": [],
+  "transport_error": null
+ },
+ {
+  "chart": "bitnami/grafana",
+  "rank": 108,
+  "stratum": 1,
+  "phase": "pilot",
+  "raw_file": "data/raw/pilot/s1_r00108_bitnami__grafana.json",
+  "pipeline": {
+   "bucket": "image_or_tag_not_found_404",
+   "class": null,
+   "track_a": null,
+   "reason": null
+  },
+  "detail_status": 200,
+  "containers_images": [
+   {
+    "name": "",
+    "image": "docker.io/bitnami/grafana:12.1.1-debian-12-r1",
+    "whitelisted": false
+   }
+  ],
+  "chart_signed": false,
+  "signatures": null,
+  "primary_image": "docker.io/bitnami/grafana:12.1.1-debian-12-r1",
+  "registry": "docker.io",
+  "owner": "bitnami",
+  "repository": "bitnami/grafana",
+  "tag": "12.1.1-debian-12-r1",
+  "manifest_status": 404,
+  "manifest": null,
+  "D_root": "",
+  "D_arch": "",
+  "discovery": [],
+  "transport_error": null
+ },
+ {
+  "chart": "eclipse-aerios/openfaas2",
+  "rank": 8539,
+  "stratum": 4,
+  "phase": "pilot",
+  "raw_file": "data/raw/pilot/s4_r08539_eclipse-aerios__openfaas2.json",
+  "pipeline": {
+   "bucket": "private_or_auth_gated",
+   "class": null,
+   "track_a": null,
+   "reason": null
+  },
+  "detail_status": 200,
+  "containers_images": [
+   {
+    "name": "",
+    "image": "prom/alertmanager:v0.27.0",
+    "whitelisted": false
+   },
+   {
+    "name": "",
+    "image": "ghcr.io/openfaas/gateway:0.27.13",
+    "whitelisted": false
+   },
+   {
+    "name": "",
+    "image": "ghcr.io/openfaas/faas-netes:0.18.12",
+    "whitelisted": false
+   },
+   {
+    "name": "",
+    "image": "nats-streaming:0.25.5",
+    "whitelisted": false
+   },
+   {
+    "name": "",
+    "image": "prom/prometheus:v2.51.2",
+    "whitelisted": false
+   },
+   {
+    "name": "",
+    "image": "ghcr.io/openfaasltd/jetstream-queue-worker:0.3.37",
+    "whitelisted": false
+   }
+  ],
+  "chart_signed": false,
+  "signatures": null,
+  "primary_image": "prom/alertmanager:v0.27.0",
+  "registry": "docker.io",
+  "owner": "prom",
+  "repository": "prom/alertmanager",
+  "tag": "v0.27.0",
+  "manifest_status": 401,
+  "manifest": null,
+  "D_root": "",
+  "D_arch": "",
+  "discovery": [],
+  "transport_error": null
+ },
+ {
+  "chart": "ublhub/ublhub",
+  "rank": 18860,
+  "stratum": 4,
+  "phase": "pilot",
+  "raw_file": "data/raw/pilot/s4_r18860_ublhub__ublhub.json",
+  "pipeline": {
+   "bucket": "private_or_auth_gated",
+   "class": null,
+   "track_a": null,
+   "reason": null
+  },
+  "detail_status": 200,
+  "containers_images": [
+   {
+    "name": "",
+    "image": "postgres:13.7",
+    "whitelisted": false
+   },
+   {
+    "name": "",
+    "image": "quay.io/projectopenubl/ublhub:v2.0.0-Beta1",
+    "whitelisted": false
+   }
+  ],
+  "chart_signed": false,
+  "signatures": null,
+  "primary_image": "postgres:13.7",
+  "registry": "docker.io",
+  "owner": "library",
+  "repository": "library/postgres",
+  "tag": "13.7",
+  "manifest_status": 401,
+  "manifest": null,
+  "D_root": "",
+  "D_arch": "",
+  "discovery": [],
+  "transport_error": null
+ }
+]

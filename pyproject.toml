@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "oci-attest-audit"
+version = "0.1.0"
+description = "Preflight audit: does a Helm chart's primary Docker Hub image carry a discoverable cryptographic signature artifact?"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+
+[project.scripts]
+oci-attest-audit = "cli:main"
+
+[tool.setuptools]
+py-modules = ["core", "fetch", "pipeline", "cli"]
+package-dir = { "" = "src" }

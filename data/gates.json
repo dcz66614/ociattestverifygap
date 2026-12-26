@@ -1,0 +1,83 @@
+{
+ "gates": [
+  {
+   "id": 1,
+   "name": "eligible >= 240",
+   "threshold": 240,
+   "observed": 327,
+   "pass": true
+  },
+  {
+   "id": 2,
+   "name": "error bucket share of sampled <= 10%",
+   "threshold": 0.1,
+   "observed": 0.0010416666666666667,
+   "pass": true
+  },
+  {
+   "id": 3,
+   "name": "HT Track A >= 25% and 95% CI lower >= 20%",
+   "threshold": {
+    "estimate": 0.25,
+    "ci_lower": 0.2
+   },
+   "observed": {
+    "estimate": 0.9747647477321892,
+    "ci_lower": 0.9550414139038308
+   },
+   "pass": true
+  },
+  {
+   "id": 4,
+   "name": "A1 HT >= 5%, A1 raw >= 15, A1 publishers >= 10",
+   "threshold": {
+    "a1_ht": 0.05,
+    "a1_raw": 15,
+    "a1_publishers": 10
+   },
+   "observed": {
+    "a1_ht": 0.43605690944617526,
+    "a1_raw": 138,
+    "a1_publishers": 118
+   },
+   "pass": true
+  },
+  {
+   "id": 5,
+   "name": "Track A distinct owner namespaces >= 100",
+   "threshold": 100,
+   "observed": 216,
+   "pass": true
+  },
+  {
+   "id": 6,
+   "name": "LOO min Track A >= 20%",
+   "threshold": 0.2,
+   "observed": 0.9718398255657332,
+   "pass": true
+  },
+  {
+   "id": 7,
+   "name": "recent eligible Track A HT >= 20% (recent eligible raw >= 30)",
+   "threshold": {
+    "recent_ht": 0.2,
+    "recent_eligible_raw": 30
+   },
+   "observed": {
+    "recent_ht": 0.9497758162521881,
+    "recent_eligible_raw": 209
+   },
+   "pass": true
+  },
+  {
+   "id": 8,
+   "name": "manual audit 20/20 agree",
+   "threshold": "20/20",
+   "observed": "20/20",
+   "pass": true
+  }
+ ],
+ "pass_excl_audit": true,
+ "audit": "done",
+ "overall": "PASS"
+}

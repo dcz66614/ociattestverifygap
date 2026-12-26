@@ -1,0 +1,722 @@
+[
+ {
+  "chart": "wallarm/wallarm-ingress",
+  "rank": 1607,
+  "stratum": 3,
+  "phase": "main",
+  "bucket": "eligible",
+  "class": "signed",
+  "raw_file": "data/raw/main/s3_r01607_wallarm__wallarm-ingress.json"
+ },
+ {
+  "chart": "k8s-jupyterhub/jupyterhub-chart",
+  "rank": 14572,
+  "stratum": 4,
+  "phase": "main",
+  "bucket": "eligible",
+  "class": "signed",
+  "raw_file": "data/raw/main/s4_r14572_k8s-jupyterhub__jupyterhub-chart.json"
+ },
+ {
+  "chart": "volker-raschek/homeassistant",
+  "rank": 458,
+  "stratum": 2,
+  "phase": "pilot",
+  "bucket": "eligible",
+  "class": "signed",
+  "raw_file": "data/raw/pilot/s2_r00458_volker-raschek__homeassistant.json"
+ },
+ {
+  "chart": "vaultwarden/vaultwarden",
+  "rank": 313,
+  "stratum": 2,
+  "phase": "pilot",
+  "bucket": "eligible",
+  "class": "signed",
+  "raw_file": "data/raw/pilot/s2_r00313_vaultwarden__vaultwarden.json"
+ },
+ {
+  "chart": "ory/kratos",
+  "rank": 398,
+  "stratum": 2,
+  "phase": "pilot",
+  "bucket": "eligible",
+  "class": "signed",
+  "raw_file": "data/raw/pilot/s2_r00398_ory__kratos.json"
+ },
+ {
+  "chart": "community-charts/mlflow",
+  "rank": 139,
+  "stratum": 1,
+  "phase": "pilot",
+  "bucket": "eligible",
+  "class": "signed",
+  "raw_file": "data/raw/pilot/s1_r00139_community-charts__mlflow.json"
+ },
+ {
+  "chart": "percona/psmdb-db",
+  "rank": 1184,
+  "stratum": 2,
+  "phase": "pilot",
+  "bucket": "eligible",
+  "class": "signed_attestation_only",
+  "raw_file": "data/raw/pilot/s2_r01184_percona__psmdb-db.json"
+ },
+ {
+  "chart": "k8s-stuck-pod-cleaner/stuck-pod-cleaner",
+  "rank": 3118,
+  "stratum": 3,
+  "phase": "pilot",
+  "bucket": "eligible",
+  "class": "signed",
+  "raw_file": "data/raw/pilot/s3_r03118_k8s-stuck-pod-cleaner__stuck-pod-cleaner.json"
+ },
+ {
+  "chart": "rm3l/ghost-export-to-s3",
+  "rank": 2405,
+  "stratum": 3,
+  "phase": "main",
+  "bucket": "eligible",
+  "class": "signed",
+  "raw_file": "data/raw/main/s3_r02405_rm3l__ghost-export-to-s3.json"
+ },
+ {
+  "chart": "qdrant/qdrant",
+  "rank": 143,
+  "stratum": 1,
+  "phase": "pilot",
+  "bucket": "eligible",
+  "class": "signed",
+  "raw_file": "data/raw/pilot/s1_r00143_qdrant__qdrant.json"
+ },
+ {
+  "chart": "istio-official/cni",
+  "rank": 259,
+  "stratum": 2,
+  "phase": "main",
+  "bucket": "eligible",
+  "class": "signed",
+  "raw_file": "data/raw/main/s2_r00259_istio-official__cni.json"
+ },
+ {
+  "chart": "ory/oathkeeper",
+  "rank": 926,
+  "stratum": 2,
+  "phase": "main",
+  "bucket": "eligible",
+  "class": "signed",
+  "raw_file": "data/raw/main/s2_r00926_ory__oathkeeper.json"
+ },
+ {
+  "chart": "epmdedp-dev/nexus-operator",
+  "rank": 2760,
+  "stratum": 3,
+  "phase": "pilot",
+  "bucket": "eligible",
+  "class": "signed",
+  "raw_file": "data/raw/pilot/s3_r02760_epmdedp-dev__nexus-operator.json"
+ },
+ {
+  "chart": "lagoon-charts/lagoon-docker-host",
+  "rank": 4157,
+  "stratum": 3,
+  "phase": "main",
+  "bucket": "eligible",
+  "class": "signed",
+  "raw_file": "data/raw/main/s3_r04157_lagoon-charts__lagoon-docker-host.json"
+ },
+ {
+  "chart": "ilum/ilum-jupyter",
+  "rank": 2497,
+  "stratum": 3,
+  "phase": "main",
+  "bucket": "eligible",
+  "class": "signed",
+  "raw_file": "data/raw/main/s3_r02497_ilum__ilum-jupyter.json"
+ },
+ {
+  "chart": "bitnami/nginx",
+  "rank": 46,
+  "stratum": 1,
+  "phase": "pilot",
+  "bucket": "eligible",
+  "class": "signed",
+  "raw_file": "data/raw/pilot/s1_r00046_bitnami__nginx.json"
+ },
+ {
+  "chart": "oneuptime/oneuptime",
+  "rank": 449,
+  "stratum": 2,
+  "phase": "pilot",
+  "bucket": "eligible",
+  "class": "signed",
+  "raw_file": "data/raw/pilot/s2_r00449_oneuptime__oneuptime.json"
+ },
+ {
+  "chart": "victoriametrics/victoria-metrics-operator",
+  "rank": 226,
+  "stratum": 2,
+  "phase": "main",
+  "bucket": "eligible",
+  "class": "signed",
+  "raw_file": "data/raw/main/s2_r00226_victoriametrics__victoria-metrics-operator.json"
+ },
+ {
+  "chart": "bitnami/mongodb",
+  "rank": 29,
+  "stratum": 1,
+  "phase": "pilot",
+  "bucket": "eligible",
+  "class": "signed",
+  "raw_file": "data/raw/pilot/s1_r00029_bitnami__mongodb.json"
+ },
+ {
+  "chart": "falcosecurity/falco",
+  "rank": 89,
+  "stratum": 1,
+  "phase": "pilot",
+  "bucket": "eligible",
+  "class": "signed",
+  "raw_file": "data/raw/pilot/s1_r00089_falcosecurity__falco.json"
+ },
+ {
+  "chart": "bitnami/aspnet-core",
+  "rank": 689,
+  "stratum": 2,
+  "phase": "pilot",
+  "bucket": "eligible",
+  "class": "signed",
+  "raw_file": "data/raw/pilot/s2_r00689_bitnami__aspnet-core.json"
+ },
+ {
+  "chart": "openproject-helm-charts/openproject",
+  "rank": 348,
+  "stratum": 2,
+  "phase": "main",
+  "bucket": "eligible",
+  "class": "signed",
+  "raw_file": "data/raw/main/s2_r00348_openproject-helm-charts__openproject.json"
+ },
+ {
+  "chart": "connaisseur/connaisseur",
+  "rank": 672,
+  "stratum": 2,
+  "phase": "main",
+  "bucket": "eligible",
+  "class": "signed",
+  "raw_file": "data/raw/main/s2_r00672_connaisseur__connaisseur.json"
+ },
+ {
+  "chart": "radar-base/kratos",
+  "rank": 7156,
+  "stratum": 4,
+  "phase": "main",
+  "bucket": "eligible",
+  "class": "signed",
+  "raw_file": "data/raw/main/s4_r07156_radar-base__kratos.json"
+ },
+ {
+  "chart": "dragonfly/dragonfly",
+  "rank": 302,
+  "stratum": 2,
+  "phase": "pilot",
+  "bucket": "eligible",
+  "class": "signed",
+  "raw_file": "data/raw/pilot/s2_r00302_dragonfly__dragonfly.json"
+ },
+ {
+  "chart": "dragonfly/dragonfly-stack",
+  "rank": 2313,
+  "stratum": 3,
+  "phase": "main",
+  "bucket": "eligible",
+  "class": "signed",
+  "raw_file": "data/raw/main/s3_r02313_dragonfly__dragonfly-stack.json"
+ },
+ {
+  "chart": "kubearmor/kubearmor",
+  "rank": 1728,
+  "stratum": 3,
+  "phase": "main",
+  "bucket": "eligible",
+  "class": "signed",
+  "raw_file": "data/raw/main/s3_r01728_kubearmor__kubearmor.json"
+ },
+ {
+  "chart": "signoz/k8s-infra",
+  "rank": 709,
+  "stratum": 2,
+  "phase": "main",
+  "bucket": "eligible",
+  "class": "signed",
+  "raw_file": "data/raw/main/s2_r00709_signoz__k8s-infra.json"
+ },
+ {
+  "chart": "gissilabs/vaultwarden",
+  "rank": 190,
+  "stratum": 1,
+  "phase": "pilot",
+  "bucket": "eligible",
+  "class": "signed",
+  "raw_file": "data/raw/pilot/s1_r00190_gissilabs__vaultwarden.json"
+ },
+ {
+  "chart": "bitnami/postgresql",
+  "rank": 8,
+  "stratum": 1,
+  "phase": "pilot",
+  "bucket": "eligible",
+  "class": "signed",
+  "raw_file": "data/raw/pilot/s1_r00008_bitnami__postgresql.json"
+ },
+ {
+  "chart": "bitnami/redis",
+  "rank": 6,
+  "stratum": 1,
+  "phase": "pilot",
+  "bucket": "eligible",
+  "class": "signed",
+  "raw_file": "data/raw/pilot/s1_r00006_bitnami__redis.json"
+ },
+ {
+  "chart": "seaweedfs/seaweedfs",
+  "rank": 257,
+  "stratum": 2,
+  "phase": "pilot",
+  "bucket": "eligible",
+  "class": "signed",
+  "raw_file": "data/raw/pilot/s2_r00257_seaweedfs__seaweedfs.json"
+ },
+ {
+  "chart": "bitnami/wordpress",
+  "rank": 47,
+  "stratum": 1,
+  "phase": "pilot",
+  "bucket": "eligible",
+  "class": "signed",
+  "raw_file": "data/raw/pilot/s1_r00047_bitnami__wordpress.json"
+ },
+ {
+  "chart": "kong/kong-operator",
+  "rank": 1240,
+  "stratum": 2,
+  "phase": "pilot",
+  "bucket": "eligible",
+  "class": "signed",
+  "raw_file": "data/raw/pilot/s2_r01240_kong__kong-operator.json"
+ },
+ {
+  "chart": "bitnami/mariadb",
+  "rank": 61,
+  "stratum": 1,
+  "phase": "main",
+  "bucket": "eligible",
+  "class": "signed",
+  "raw_file": "data/raw/main/s1_r00061_bitnami__mariadb.json"
+ },
+ {
+  "chart": "mycel/mycel",
+  "rank": 1250,
+  "stratum": 2,
+  "phase": "pilot",
+  "bucket": "eligible",
+  "class": "signed",
+  "raw_file": "data/raw/pilot/s2_r01250_mycel__mycel.json"
+ },
+ {
+  "chart": "arcadedb/arcadedb",
+  "rank": 3283,
+  "stratum": 3,
+  "phase": "pilot",
+  "bucket": "eligible",
+  "class": "signed",
+  "raw_file": "data/raw/pilot/s3_r03283_arcadedb__arcadedb.json"
+ },
+ {
+  "chart": "epmdedp-dev/tekton-custom-task",
+  "rank": 10142,
+  "stratum": 4,
+  "phase": "pilot",
+  "bucket": "eligible",
+  "class": "signed",
+  "raw_file": "data/raw/pilot/s4_r10142_epmdedp-dev__tekton-custom-task.json"
+ },
+ {
+  "chart": "bitnami/haproxy",
+  "rank": 700,
+  "stratum": 2,
+  "phase": "main",
+  "bucket": "eligible",
+  "class": "signed",
+  "raw_file": "data/raw/main/s2_r00700_bitnami__haproxy.json"
+ },
+ {
+  "chart": "loeken-at-home/jellyfin",
+  "rank": 854,
+  "stratum": 2,
+  "phase": "main",
+  "bucket": "eligible",
+  "class": "A1",
+  "raw_file": "data/raw/main/s2_r00854_loeken-at-home__jellyfin.json"
+ },
+ {
+  "chart": "glebrodionov94-redmine/redmine",
+  "rank": 2993,
+  "stratum": 3,
+  "phase": "main",
+  "bucket": "eligible",
+  "class": "A1",
+  "raw_file": "data/raw/main/s3_r02993_glebrodionov94-redmine__redmine.json"
+ },
+ {
+  "chart": "cloudpirates-keycloak/keycloak",
+  "rank": 164,
+  "stratum": 1,
+  "phase": "pilot",
+  "bucket": "eligible",
+  "class": "A1",
+  "raw_file": "data/raw/pilot/s1_r00164_cloudpirates-keycloak__keycloak.json"
+ },
+ {
+  "chart": "grafana/alloy",
+  "rank": 60,
+  "stratum": 1,
+  "phase": "pilot",
+  "bucket": "eligible",
+  "class": "A1",
+  "raw_file": "data/raw/pilot/s1_r00060_grafana__alloy.json"
+ },
+ {
+  "chart": "glenndehaan/contentbridge",
+  "rank": 5403,
+  "stratum": 4,
+  "phase": "pilot",
+  "bucket": "eligible",
+  "class": "A1",
+  "raw_file": "data/raw/pilot/s4_r05403_glenndehaan__contentbridge.json"
+ },
+ {
+  "chart": "ankra-charts/digitalocean-csi",
+  "rank": 2295,
+  "stratum": 3,
+  "phase": "pilot",
+  "bucket": "eligible",
+  "class": "A1",
+  "raw_file": "data/raw/pilot/s3_r02295_ankra-charts__digitalocean-csi.json"
+ },
+ {
+  "chart": "statcan/dremio",
+  "rank": 1143,
+  "stratum": 2,
+  "phase": "pilot",
+  "bucket": "eligible",
+  "class": "A1",
+  "raw_file": "data/raw/pilot/s2_r01143_statcan__dremio.json"
+ },
+ {
+  "chart": "nginx-ingress-chart/nginx-ingress",
+  "rank": 872,
+  "stratum": 2,
+  "phase": "main",
+  "bucket": "eligible",
+  "class": "A1",
+  "raw_file": "data/raw/main/s2_r00872_nginx-ingress-chart__nginx-ingress.json"
+ },
+ {
+  "chart": "runix/pgadmin4",
+  "rank": 45,
+  "stratum": 1,
+  "phase": "pilot",
+  "bucket": "eligible",
+  "class": "A1",
+  "raw_file": "data/raw/pilot/s1_r00045_runix__pgadmin4.json"
+ },
+ {
+  "chart": "open5gs-webui/open5gs-webui",
+  "rank": 2819,
+  "stratum": 3,
+  "phase": "main",
+  "bucket": "eligible",
+  "class": "A1",
+  "raw_file": "data/raw/main/s3_r02819_open5gs-webui__open5gs-webui.json"
+ },
+ {
+  "chart": "codedesignplus-charts/ms-locations-rest",
+  "rank": 7965,
+  "stratum": 4,
+  "phase": "pilot",
+  "bucket": "eligible",
+  "class": "A1",
+  "raw_file": "data/raw/pilot/s4_r07965_codedesignplus-charts__ms-locations-rest.json"
+ },
+ {
+  "chart": "christianhuth/dns-exporter",
+  "rank": 1350,
+  "stratum": 2,
+  "phase": "main",
+  "bucket": "eligible",
+  "class": "A1",
+  "raw_file": "data/raw/main/s2_r01350_christianhuth__dns-exporter.json"
+ },
+ {
+  "chart": "dashdns/dashdns",
+  "rank": 12464,
+  "stratum": 4,
+  "phase": "pilot",
+  "bucket": "eligible",
+  "class": "A1",
+  "raw_file": "data/raw/pilot/s4_r12464_dashdns__dashdns.json"
+ },
+ {
+  "chart": "rotational/honu",
+  "rank": 6658,
+  "stratum": 4,
+  "phase": "main",
+  "bucket": "eligible",
+  "class": "A1",
+  "raw_file": "data/raw/main/s4_r06658_rotational__honu.json"
+ },
+ {
+  "chart": "pritunl-slack-app/pritunl-slack-app",
+  "rank": 2926,
+  "stratum": 3,
+  "phase": "main",
+  "bucket": "eligible",
+  "class": "A1",
+  "raw_file": "data/raw/main/s3_r02926_pritunl-slack-app__pritunl-slack-app.json"
+ },
+ {
+  "chart": "t3n/snipeit",
+  "rank": 521,
+  "stratum": 2,
+  "phase": "pilot",
+  "bucket": "eligible",
+  "class": "A1",
+  "raw_file": "data/raw/pilot/s2_r00521_t3n__snipeit.json"
+ },
+ {
+  "chart": "lucenia/lucenia",
+  "rank": 1945,
+  "stratum": 3,
+  "phase": "pilot",
+  "bucket": "eligible",
+  "class": "A1",
+  "raw_file": "data/raw/pilot/s3_r01945_lucenia__lucenia.json"
+ },
+ {
+  "chart": "obeone/technitium-dnsserver",
+  "rank": 889,
+  "stratum": 2,
+  "phase": "pilot",
+  "bucket": "eligible",
+  "class": "A1",
+  "raw_file": "data/raw/pilot/s2_r00889_obeone__technitium-dnsserver.json"
+ },
+ {
+  "chart": "zekker6/nocodb",
+  "rank": 1487,
+  "stratum": 2,
+  "phase": "main",
+  "bucket": "eligible",
+  "class": "A1",
+  "raw_file": "data/raw/main/s2_r01487_zekker6__nocodb.json"
+ },
+ {
+  "chart": "beaverdeck/beaverdeck",
+  "rank": 785,
+  "stratum": 2,
+  "phase": "main",
+  "bucket": "eligible",
+  "class": "A1",
+  "raw_file": "data/raw/main/s2_r00785_beaverdeck__beaverdeck.json"
+ },
+ {
+  "chart": "harbor/harbor",
+  "rank": 14,
+  "stratum": 1,
+  "phase": "pilot",
+  "bucket": "eligible",
+  "class": "A2",
+  "raw_file": "data/raw/pilot/s1_r00014_harbor__harbor.json"
+ },
+ {
+  "chart": "softizy/coredns",
+  "rank": 1342,
+  "stratum": 2,
+  "phase": "main",
+  "bucket": "eligible",
+  "class": "A2",
+  "raw_file": "data/raw/main/s2_r01342_softizy__coredns.json"
+ },
+ {
+  "chart": "paradeum-team/geth",
+  "rank": 1381,
+  "stratum": 2,
+  "phase": "main",
+  "bucket": "eligible",
+  "class": "A2",
+  "raw_file": "data/raw/main/s2_r01381_paradeum-team__geth.json"
+ },
+ {
+  "chart": "ansible/ansible",
+  "rank": 985,
+  "stratum": 2,
+  "phase": "main",
+  "bucket": "eligible",
+  "class": "A2",
+  "raw_file": "data/raw/main/s2_r00985_ansible__ansible.json"
+ },
+ {
+  "chart": "gmelillo/docker-registry",
+  "rank": 2306,
+  "stratum": 3,
+  "phase": "pilot",
+  "bucket": "eligible",
+  "class": "A2",
+  "raw_file": "data/raw/pilot/s3_r02306_gmelillo__docker-registry.json"
+ },
+ {
+  "chart": "druid-helm/druid",
+  "rank": 605,
+  "stratum": 2,
+  "phase": "pilot",
+  "bucket": "eligible",
+  "class": "A2",
+  "raw_file": "data/raw/pilot/s2_r00605_druid-helm__druid.json"
+ },
+ {
+  "chart": "vmware-tanzu/velero",
+  "rank": 30,
+  "stratum": 1,
+  "phase": "pilot",
+  "bucket": "eligible",
+  "class": "A2",
+  "raw_file": "data/raw/pilot/s1_r00030_vmware-tanzu__velero.json"
+ },
+ {
+  "chart": "ealenn/echo-server",
+  "rank": 651,
+  "stratum": 2,
+  "phase": "main",
+  "bucket": "eligible",
+  "class": "A2",
+  "raw_file": "data/raw/main/s2_r00651_ealenn__echo-server.json"
+ },
+ {
+  "chart": "sonatype/nexus-iq-server",
+  "rank": 804,
+  "stratum": 2,
+  "phase": "pilot",
+  "bucket": "eligible",
+  "class": "A2",
+  "raw_file": "data/raw/pilot/s2_r00804_sonatype__nexus-iq-server.json"
+ },
+ {
+  "chart": "ntfy/ntfy",
+  "rank": 630,
+  "stratum": 2,
+  "phase": "pilot",
+  "bucket": "eligible",
+  "class": "A2",
+  "raw_file": "data/raw/pilot/s2_r00630_ntfy__ntfy.json"
+ },
+ {
+  "chart": "digitalist-open-cloud-matomo/matomo",
+  "rank": 3690,
+  "stratum": 3,
+  "phase": "main",
+  "bucket": "eligible",
+  "class": "A2",
+  "raw_file": "data/raw/main/s3_r03690_digitalist-open-cloud-matomo__matomo.json"
+ },
+ {
+  "chart": "jenkins-x/vault-operator",
+  "rank": 18969,
+  "stratum": 4,
+  "phase": "main",
+  "bucket": "eligible",
+  "class": "A2",
+  "raw_file": "data/raw/main/s4_r18969_jenkins-x__vault-operator.json"
+ },
+ {
+  "chart": "djjudas21/autonodelabel",
+  "rank": 4664,
+  "stratum": 3,
+  "phase": "main",
+  "bucket": "eligible",
+  "class": "A2",
+  "raw_file": "data/raw/main/s3_r04664_djjudas21__autonodelabel.json"
+ },
+ {
+  "chart": "belihelmapp/myhelmapp",
+  "rank": 15956,
+  "stratum": 4,
+  "phase": "pilot",
+  "bucket": "eligible",
+  "class": "A2",
+  "raw_file": "data/raw/pilot/s4_r15956_belihelmapp__myhelmapp.json"
+ },
+ {
+  "chart": "void-xmh/go-eg",
+  "rank": 3514,
+  "stratum": 3,
+  "phase": "pilot",
+  "bucket": "eligible",
+  "class": "A2",
+  "raw_file": "data/raw/pilot/s3_r03514_void-xmh__go-eg.json"
+ },
+ {
+  "chart": "free5gc/free5gc",
+  "rank": 2388,
+  "stratum": 3,
+  "phase": "main",
+  "bucket": "eligible",
+  "class": "A2",
+  "raw_file": "data/raw/main/s3_r02388_free5gc__free5gc.json"
+ },
+ {
+  "chart": "tor-snowflake-proxy/tor-snowflake-proxy",
+  "rank": 3153,
+  "stratum": 3,
+  "phase": "pilot",
+  "bucket": "eligible",
+  "class": "A2",
+  "raw_file": "data/raw/pilot/s3_r03153_tor-snowflake-proxy__tor-snowflake-proxy.json"
+ },
+ {
+  "chart": "frinx-helm-charts/inventory",
+  "rank": 14373,
+  "stratum": 4,
+  "phase": "main",
+  "bucket": "eligible",
+  "class": "A2",
+  "raw_file": "data/raw/main/s4_r14373_frinx-helm-charts__inventory.json"
+ },
+ {
+  "chart": "kubmod/kubemod",
+  "rank": 3640,
+  "stratum": 3,
+  "phase": "main",
+  "bucket": "eligible",
+  "class": "A2",
+  "raw_file": "data/raw/main/s3_r03640_kubmod__kubemod.json"
+ },
+ {
+  "chart": "stakater/stakater-helm-push",
+  "rank": 9921,
+  "stratum": 4,
+  "phase": "pilot",
+  "bucket": "eligible",
+  "class": "A2",
+  "raw_file": "data/raw/pilot/s4_r09921_stakater__stakater-helm-push.json"
+ },
+ {
+  "chart": "camptocamp3/haproxy-postgres",
+  "rank": 13733,
+  "stratum": 4,
+  "phase": "pilot",
+  "bucket": "eligible",
+  "class": "A2",
+  "raw_file": "data/raw/pilot/s4_r13733_camptocamp3__haproxy-postgres.json"
+ }
+]

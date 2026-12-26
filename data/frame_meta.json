@@ -1,0 +1,23 @@
+{
+ "fetched_at": "2026-12-26T07:04:30.484332+00:00",
+ "query": "kind=0&deprecated=false&sort=stars&limit=60&facets=false",
+ "pagination_total_count_first": 19466,
+ "pagination_total_count_min": 19466,
+ "pagination_total_count_max": 19466,
+ "pages_fetched": 325,
+ "rows": 19451,
+ "duplicates_removed": 15,
+ "frame_sha256": "4fccbbc20d6e08f7c53ec186bfc1c47648281b81c3ac3b69775be5f10425cca8",
+ "Nh": {
+  "1": 200,
+  "2": 1300,
+  "3": 3500,
+  "4": 14451
+ },
+ "strata": {
+  "1": "rank 1-200",
+  "2": "rank 201-1500",
+  "3": "rank 1501-5000",
+  "4": "rank 5001-end"
+ }
+}

@@ -1,0 +1,394 @@
+{
+ "kind": "pooled",
+ "seed": null,
+ "n_sampled": 1800,
+ "nh": {
+  "1": 200,
+  "2": 534,
+  "3": 534,
+  "4": 532
+ },
+ "buckets": {
+  "image_or_tag_not_found_404": 79,
+  "non_docker_registry": 593,
+  "eligible": 600,
+  "chart_no_indexed_images": 473,
+  "private_or_auth_gated": 47,
+  "non_container_or_invalid_manifest": 1,
+  "detail_error": 5,
+  "unparseable_ref": 1,
+  "discovery_error": 1
+ },
+ "per_stratum": {
+  "1": {
+   "n": 200,
+   "eligible": 64,
+   "eligible_rate": 0.32,
+   "track_a": 54,
+   "a1": 34,
+   "track_a_raw": 0.84375,
+   "buckets": {
+    "image_or_tag_not_found_404": 32,
+    "non_docker_registry": 74,
+    "eligible": 64,
+    "chart_no_indexed_images": 28,
+    "private_or_auth_gated": 2
+   }
+  },
+  "2": {
+   "n": 534,
+   "eligible": 200,
+   "eligible_rate": 0.37453183520599254,
+   "track_a": 184,
+   "a1": 84,
+   "track_a_raw": 0.92,
+   "buckets": {
+    "eligible": 200,
+    "non_docker_registry": 176,
+    "chart_no_indexed_images": 127,
+    "image_or_tag_not_found_404": 26,
+    "private_or_auth_gated": 5
+   }
+  },
+  "3": {
+   "n": 534,
+   "eligible": 190,
+   "eligible_rate": 0.35580524344569286,
+   "track_a": 181,
+   "a1": 82,
+   "track_a_raw": 0.9526315789473684,
+   "buckets": {
+    "chart_no_indexed_images": 146,
+    "private_or_auth_gated": 12,
+    "eligible": 190,
+    "non_docker_registry": 173,
+    "image_or_tag_not_found_404": 11,
+    "non_container_or_invalid_manifest": 1,
+    "unparseable_ref": 1
+   }
+  },
+  "4": {
+   "n": 532,
+   "eligible": 146,
+   "eligible_rate": 0.2744360902255639,
+   "track_a": 143,
+   "a1": 68,
+   "track_a_raw": 0.9794520547945206,
+   "buckets": {
+    "chart_no_indexed_images": 172,
+    "non_docker_registry": 170,
+    "eligible": 146,
+    "private_or_auth_gated": 28,
+    "image_or_tag_not_found_404": 10,
+    "detail_error": 5,
+    "discovery_error": 1
+   }
+  }
+ },
+ "eligible": 600,
+ "classes": {
+  "A2": 294,
+  "signed": 35,
+  "A1": 268,
+  "signed_attestation_only": 3
+ },
+ "raw_counts": {
+  "track_a": "562/600",
+  "a1": "268/600",
+  "a2": "294/600",
+  "signed": "38/600",
+  "eligible_of_sampled": "600/1800"
+ },
+ "track_a_k": 562,
+ "a1_k": 268,
+ "a2_k": 294,
+ "signed_k": 35,
+ "signed_attestation_only_k": 3,
+ "track_a_raw": 0.9366666666666666,
+ "track_a_wilson": [
+  0.9142645751147632,
+  0.9535128725795142
+ ],
+ "a1_raw_share": 0.44666666666666666,
+ "a2_raw_share": 0.49,
+ "eligible_rate_ht": {
+  "estimate": 0.2962359610136929,
+  "se": 0.014571172754609832,
+  "ci": [
+   0.26767698697687675,
+   0.324794935050509
+  ],
+  "Y": 5762.08567767734,
+  "D": 19451.0
+ },
+ "track_a_ht": {
+  "estimate": 0.9671246338554125,
+  "se": 0.00862481614156548,
+  "ci": [
+   0.9502203047113252,
+   0.9840289629994997
+  ],
+  "Y": 5572.655001267213,
+  "D": 5762.08567767734
+ },
+ "a1_ht": {
+  "estimate": 0.4552288898543926,
+  "se": 0.028909794490488302,
+  "ci": [
+   0.3985667334056372,
+   0.511891046303148
+  ],
+  "Y": 2623.067866294951,
+  "D": 5762.08567767734
+ },
+ "a2_ht": {
+  "estimate": 0.5118957440010198,
+  "se": 0.02897512179281576,
+  "ci": [
+   0.4551055483914854,
+   0.5686859396105541
+  ],
+  "Y": 2949.587134972262,
+  "D": 5762.08567767734
+ },
+ "signed_ht": {
+  "estimate": 0.03287536614458755,
+  "se": 0.00862481614156548,
+  "ci": [
+   0.01597103700050031,
+   0.0497796952886748
+  ],
+  "Y": 189.43067641012644,
+  "D": 5762.08567767734
+ },
+ "unconditional_track_a_ht": {
+  "estimate": 0.2864970953301739,
+  "se": 0.014471827626818206,
+  "ci": [
+   0.2581328341674048,
+   0.31486135649294306
+  ],
+  "Y": 5572.655001267213,
+  "D": 19451.0
+ },
+ "error_k": 6,
+ "error_share": 0.0033333333333333335,
+ "errors": [
+  {
+   "rank": 18659,
+   "stratum": 4,
+   "chart": "tezoslink/tezosLink",
+   "bucket": "detail_error",
+   "reason": "detail HTTP 404"
+  },
+  {
+   "rank": 8114,
+   "stratum": 4,
+   "chart": "emmas-charts/Navidrome",
+   "bucket": "detail_error",
+   "reason": "detail HTTP 404"
+  },
+  {
+   "rank": 19327,
+   "stratum": 4,
+   "chart": "wordpress-mariadb/Wordpress",
+   "bucket": "detail_error",
+   "reason": "detail HTTP 404"
+  },
+  {
+   "rank": 14395,
+   "stratum": 4,
+   "chart": "homeenterpriseinc/IPsec",
+   "bucket": "detail_error",
+   "reason": "detail HTTP 404"
+  },
+  {
+   "rank": 9306,
+   "stratum": 4,
+   "chart": "neomanexlabs/redis",
+   "bucket": "discovery_error",
+   "reason": "sig_tag HTTP 401 for sha256:519f0189dfdee3bc0bad61fb265fe73d864b5c64020e6579ad48a45c49965635"
+  },
+  {
+   "rank": 11861,
+   "stratum": 4,
+   "chart": "smo-helm-chart/certInitializer",
+   "bucket": "detail_error",
+   "reason": "detail HTTP 404"
+  }
+ ],
+ "non_docker_registries": {
+  "registry.gitlab.com": 7,
+  "reg.kyverno.io": 1,
+  "ghcr.io": 297,
+  "docker.elastic.co": 11,
+  "quay.io": 102,
+  "mirror.gcr.io": 2,
+  "registry.datadoghq.com": 2,
+  "registry.k8s.io": 27,
+  "public.ecr.aws": 16,
+  "cgr.dev": 3,
+  "docker.gitea.com": 1,
+  "us-docker.pkg.dev": 4,
+  "cr.fluentbit.io": 1,
+  "oci.stackable.tech": 8,
+  "gcr.io": 15,
+  "8gears.container-registry.com": 1,
+  "marketplace.azurecr.io": 6,
+  "artifacts.plane.so": 1,
+  "registry.opsmill.io": 1,
+  "containers.instana.io": 1,
+  "docker.stirlingpdf.com": 1,
+  "litmuschaos.docker.scarf.sh": 1,
+  "docker.dragonflydb.io": 1,
+  "xpkg.crossplane.io": 2,
+  "cr.yandex": 1,
+  "vcr.vngcloud.vn": 1,
+  "k8s.gcr.io": 4,
+  "infracreate-registry.cn-zhangjiakou.cr.aliyuncs.com": 1,
+  "share.ankra.cloud": 2,
+  "ocr.sh": 2,
+  "dcr.deniz.denizbank.com": 2,
+  "registry.outcold.solutions": 2,
+  "europe-west6-docker.pkg.dev": 1,
+  "registry.cn-shanghai.aliyuncs.com": 3,
+  "harbor.ntppool.org": 1,
+  "registry.redhat.io": 2,
+  "docker-registry.wikimedia.org": 3,
+  "artifactory.cloud.statcan.ca": 2,
+  "registry.cloud.soda.io": 1,
+  "harbor.docker-service.de": 2,
+  "icr.io": 5,
+  "nvcr.io": 1,
+  "artifactory.dyn.ntnxdpro.com": 3,
+  "mcr.microsoft.com": 1,
+  "codeberg.org": 2,
+  "gitlab.example.com": 1,
+  "registry.upwind.io": 2,
+  "code.forgejo.org": 1,
+  "cr.l5d.io": 1,
+  "docker.redpanda.com": 2,
+  "lscr.io": 2,
+  "registry.access.redhat.com": 1,
+  "container-registry.oracle.com": 2,
+  "containers.promitor.io": 2,
+  "apecloud-registry.cn-zhangjiakou.cr.aliyuncs.com": 1,
+  "dkr.fraq.io": 1,
+  "registry.aliyuncs.com": 1,
+  "us.gcr.io": 1,
+  "registry.cn-hangzhou.aliyuncs.com": 4,
+  "gitlab.desy.de:5555": 1,
+  "registry.invalid": 1,
+  "acrmapfredevops.azurecr.io": 1,
+  "us-central1-docker.pkg.dev": 1,
+  "europe-west3-docker.pkg.dev": 1,
+  "jugit-registry.fz-juelich.de": 1,
+  "registry.hub.docker.com": 2,
+  "registry.cn-beijing.aliyuncs.com": 3,
+  "factory.talos.dev": 1,
+  "gitlab.assist-iot.eu:5050": 1,
+  "k8scc01covidacr.azurecr.io": 1,
+  "cx-harbor.btech.id": 1,
+  "docker.osgeo.org": 1,
+  "cr.siemens.com": 1
+ },
+ "track_a_owners": 356,
+ "eligible_owners": 375,
+ "a1_publishers": 214,
+ "a1_owners": 154,
+ "loo": {
+  "min": 0.9602333008053965,
+  "min_cluster": "library",
+  "max": 0.9728172422062173,
+  "max_cluster": "epamedp",
+  "clusters": 375
+ },
+ "recent": {
+  "eligible": 382,
+  "track_a_k": 346,
+  "track_a_ht": {
+   "estimate": 0.9461427698064151,
+   "se": 0.014122731403741212,
+   "ci": [
+    0.9184627246734128,
+    0.9738228149394174
+   ],
+   "Y": 2807.8781504322606,
+   "D": 2967.7108360789616
+  }
+ },
+ "manski_errors_only": [
+  0.9405218731679681,
+  0.9680289387065565
+ ],
+ "manski_errors_plus_404": [
+  0.8756397544641115,
+  0.9702344697559755
+ ],
+ "manski_all_chart": [
+  0.2864970953301739,
+  0.990261134316481
+ ],
+ "manski_all_chart_denominator": "full frame; every non-eligible bucket unknown, so lower bound = unconditional Track A share",
+ "discovery_channels": {
+  "eligible_charts": 600,
+  "status_counts": {
+   "att_tag:200": 15,
+   "att_tag:404": 1041,
+   "referrers:200": 1056,
+   "referrers_tag:200": 21,
+   "referrers_tag:404": 1035,
+   "sig_tag:200": 37,
+   "sig_tag:404": 1019
+  },
+  "referrers_descriptor_counts": {
+   "referrers:200:desc=0": 917,
+   "referrers:200:desc=1": 123,
+   "referrers:200:desc=15": 1,
+   "referrers:200:desc=2": 10,
+   "referrers:200:desc=3": 3,
+   "referrers:200:desc=4": 2,
+   "referrers_tag:200:desc=1": 21,
+   "referrers_tag:404:desc=0": 1035
+  },
+  "referrer_artifact_types": {
+   "None": 1,
+   "application/vnd.cncf.notary.signature": 39,
+   "application/vnd.cyclonedx+json": 1,
+   "application/vnd.dev.sigstore.bundle.v0.3+json": 44,
+   "application/vnd.docker.attestation.manifest.v1+json": 111
+  },
+  "crypto_evidence_artifacts": {
+   "att_tag:sig=False,signed_att=True": 15,
+   "referrers:sig=False,signed_att=True": 4,
+   "referrers:sig=True,signed_att=False": 33,
+   "referrers:sig=True,signed_att=True": 2,
+   "referrers_tag:sig=False,signed_att=True": 1,
+   "referrers_tag:sig=True,signed_att=False": 20,
+   "sig_tag:sig=True,signed_att=False": 37
+  },
+  "signed_channel_combinations": {
+   "att_tag+referrers": 1,
+   "att_tag+referrers+referrers_tag+sig_tag": 9,
+   "att_tag+referrers_tag+sig_tag": 1,
+   "att_tag+sig_tag": 4,
+   "referrers": 12,
+   "referrers+referrers_tag": 2,
+   "referrers+sig_tag": 1,
+   "sig_tag": 8
+  },
+  "has_signature_k": 35,
+  "has_signed_attestation_k": 20,
+  "signed_attestation_only_k": 3,
+  "has_unsigned_attestation_k": 103
+ },
+ "track_b": {
+  "mutable_tag_eligible_k": 582,
+  "digest_pinned_eligible_k": 18,
+  "chart_signed_eligible_k": 105,
+  "manifest_kinds": {
+   "index": 456,
+   "single": 144
+  }
+ }
+}

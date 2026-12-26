@@ -1,0 +1,1597 @@
+{
+ "project": "P113R OciAttestVerifyGap",
+ "frame_N": 19451,
+ "Nh": {
+  "1": 200,
+  "2": 1300,
+  "3": 3500,
+  "4": 14451
+ },
+ "frame_sha256": "4fccbbc20d6e08f7c53ec186bfc1c47648281b81c3ac3b69775be5f10425cca8",
+ "frame_fetched_at": "2026-12-26T07:04:30.484332+00:00",
+ "pilot": {
+  "kind": "pilot",
+  "seed": 113202701,
+  "n_sampled": 960,
+  "nh": {
+   "1": 160,
+   "2": 267,
+   "3": 267,
+   "4": 266
+  },
+  "buckets": {
+   "image_or_tag_not_found_404": 50,
+   "non_docker_registry": 310,
+   "eligible": 327,
+   "chart_no_indexed_images": 240,
+   "private_or_auth_gated": 31,
+   "non_container_or_invalid_manifest": 1,
+   "detail_error": 1
+  },
+  "per_stratum": {
+   "1": {
+    "n": 160,
+    "eligible": 55,
+    "eligible_rate": 0.34375,
+    "track_a": 46,
+    "a1": 29,
+    "track_a_raw": 0.8363636363636363,
+    "buckets": {
+     "image_or_tag_not_found_404": 24,
+     "non_docker_registry": 57,
+     "eligible": 55,
+     "chart_no_indexed_images": 23,
+     "private_or_auth_gated": 1
+    }
+   },
+   "2": {
+    "n": 267,
+    "eligible": 101,
+    "eligible_rate": 0.3782771535580524,
+    "track_a": 92,
+    "a1": 36,
+    "track_a_raw": 0.9108910891089109,
+    "buckets": {
+     "eligible": 101,
+     "non_docker_registry": 93,
+     "chart_no_indexed_images": 57,
+     "image_or_tag_not_found_404": 13,
+     "private_or_auth_gated": 3
+    }
+   },
+   "3": {
+    "n": 267,
+    "eligible": 96,
+    "eligible_rate": 0.3595505617977528,
+    "track_a": 93,
+    "a1": 39,
+    "track_a_raw": 0.96875,
+    "buckets": {
+     "chart_no_indexed_images": 76,
+     "private_or_auth_gated": 7,
+     "eligible": 96,
+     "non_docker_registry": 82,
+     "image_or_tag_not_found_404": 5,
+     "non_container_or_invalid_manifest": 1
+    }
+   },
+   "4": {
+    "n": 266,
+    "eligible": 75,
+    "eligible_rate": 0.2819548872180451,
+    "track_a": 74,
+    "a1": 34,
+    "track_a_raw": 0.9866666666666667,
+    "buckets": {
+     "chart_no_indexed_images": 84,
+     "non_docker_registry": 78,
+     "eligible": 75,
+     "private_or_auth_gated": 20,
+     "image_or_tag_not_found_404": 8,
+     "detail_error": 1
+    }
+   }
+  },
+  "eligible": 327,
+  "classes": {
+   "A2": 167,
+   "signed": 20,
+   "A1": 138,
+   "signed_attestation_only": 2
+  },
+  "raw_counts": {
+   "track_a": "305/327",
+   "a1": "138/327",
+   "a2": "167/327",
+   "signed": "22/327",
+   "eligible_of_sampled": "327/960"
+  },
+  "track_a_k": 305,
+  "a1_k": 138,
+  "a2_k": 167,
+  "signed_k": 20,
+  "signed_attestation_only_k": 2,
+  "track_a_raw": 0.9327217125382263,
+  "track_a_wilson": [
+   0.9002406407712947,
+   0.9551539671382864
+  ],
+  "a1_raw_share": 0.42201834862385323,
+  "a2_raw_share": 0.5107033639143731,
+  "eligible_rate_ht": {
+   "estimate": 0.30299045504629957,
+   "se": 0.021047359622330997,
+   "ci": [
+    0.2617383878914772,
+    0.34424252220112195
+   ],
+   "Y": 5893.467341105573,
+   "D": 19451.0
+  },
+  "track_a_ht": {
+   "estimate": 0.9747647477321892,
+   "se": 0.010063110255269226,
+   "ci": [
+    0.9550414139038308,
+    0.9944880815605477
+   ],
+   "Y": 5744.7442060206695,
+   "D": 5893.467341105573
+  },
+  "a1_ht": {
+   "estimate": 0.43605690944617526,
+   "se": 0.040950597986260745,
+   "ci": [
+    0.3557952116146317,
+    0.5163186072777188
+   ],
+   "Y": 2569.887154684464,
+   "D": 5893.467341105573
+  },
+  "a2_ht": {
+   "estimate": 0.538707838286014,
+   "se": 0.04105182023448314,
+   "ci": [
+    0.4582477484919555,
+    0.6191679280800725
+   ],
+   "Y": 3174.8570513362056,
+   "D": 5893.467341105573
+  },
+  "signed_ht": {
+   "estimate": 0.025235252267810798,
+   "se": 0.010063110255269226,
+   "ci": [
+    0.0055119184394523055,
+    0.04495858609616929
+   ],
+   "Y": 148.72313508490328,
+   "D": 5893.467341105573
+  },
+  "unconditional_track_a_ht": {
+   "estimate": 0.29534441447846743,
+   "se": 0.02095504853717373,
+   "ci": [
+    0.25427327372735425,
+    0.3364155552295806
+   ],
+   "Y": 5744.7442060206695,
+   "D": 19451.0
+  },
+  "error_k": 1,
+  "error_share": 0.0010416666666666667,
+  "errors": [
+   {
+    "rank": 18659,
+    "stratum": 4,
+    "chart": "tezoslink/tezosLink",
+    "bucket": "detail_error",
+    "reason": "detail HTTP 404"
+   }
+  ],
+  "non_docker_registries": {
+   "registry.gitlab.com": 4,
+   "reg.kyverno.io": 1,
+   "ghcr.io": 153,
+   "docker.elastic.co": 4,
+   "quay.io": 58,
+   "mirror.gcr.io": 1,
+   "registry.datadoghq.com": 1,
+   "registry.k8s.io": 20,
+   "public.ecr.aws": 8,
+   "cgr.dev": 3,
+   "docker.gitea.com": 1,
+   "us-docker.pkg.dev": 2,
+   "cr.fluentbit.io": 1,
+   "oci.stackable.tech": 6,
+   "gcr.io": 5,
+   "8gears.container-registry.com": 1,
+   "marketplace.azurecr.io": 3,
+   "artifacts.plane.so": 1,
+   "registry.opsmill.io": 1,
+   "containers.instana.io": 1,
+   "docker.stirlingpdf.com": 1,
+   "litmuschaos.docker.scarf.sh": 1,
+   "docker.dragonflydb.io": 1,
+   "xpkg.crossplane.io": 1,
+   "cr.yandex": 1,
+   "vcr.vngcloud.vn": 1,
+   "k8s.gcr.io": 4,
+   "infracreate-registry.cn-zhangjiakou.cr.aliyuncs.com": 1,
+   "share.ankra.cloud": 1,
+   "ocr.sh": 1,
+   "dcr.deniz.denizbank.com": 1,
+   "registry.outcold.solutions": 1,
+   "europe-west6-docker.pkg.dev": 1,
+   "registry.cn-shanghai.aliyuncs.com": 2,
+   "harbor.ntppool.org": 1,
+   "registry.redhat.io": 2,
+   "docker-registry.wikimedia.org": 1,
+   "artifactory.cloud.statcan.ca": 2,
+   "registry.cloud.soda.io": 1,
+   "harbor.docker-service.de": 2,
+   "icr.io": 2,
+   "nvcr.io": 1,
+   "artifactory.dyn.ntnxdpro.com": 1,
+   "mcr.microsoft.com": 1,
+   "codeberg.org": 1,
+   "gitlab.example.com": 1,
+   "registry.upwind.io": 1
+  },
+  "track_a_owners": 216,
+  "eligible_owners": 229,
+  "a1_publishers": 118,
+  "a1_owners": 90,
+  "loo": {
+   "min": 0.9718398255657332,
+   "min_cluster": "library",
+   "max": 0.9860475435187345,
+   "max_cluster": "epamedp",
+   "clusters": 229
+  },
+  "recent": {
+   "eligible": 209,
+   "track_a_k": 188,
+   "track_a_ht": {
+    "estimate": 0.9497758162521881,
+    "se": 0.020460289520590588,
+    "ci": [
+     0.9096743853622533,
+     0.9898772471421229
+    ],
+    "Y": 2720.387872771817,
+    "D": 2864.2420939990425
+   }
+  },
+  "manski_errors_only": [
+   0.9658612606961469,
+   0.9749952461595691
+  ],
+  "manski_errors_plus_404": [
+   0.8782334099109864,
+   0.9772638047275664
+  ],
+  "manski_all_chart": [
+   0.29534441447846743,
+   0.9923539594321679
+  ],
+  "manski_all_chart_denominator": "full frame; every non-eligible bucket unknown, so lower bound = unconditional Track A share",
+  "discovery_channels": {
+   "eligible_charts": 327,
+   "status_counts": {
+    "att_tag:200": 10,
+    "att_tag:404": 565,
+    "referrers:200": 575,
+    "referrers_tag:200": 14,
+    "referrers_tag:404": 561,
+    "sig_tag:200": 22,
+    "sig_tag:404": 553
+   },
+   "referrers_descriptor_counts": {
+    "referrers:200:desc=0": 491,
+    "referrers:200:desc=1": 76,
+    "referrers:200:desc=15": 1,
+    "referrers:200:desc=2": 3,
+    "referrers:200:desc=3": 2,
+    "referrers:200:desc=4": 2,
+    "referrers_tag:200:desc=1": 14,
+    "referrers_tag:404:desc=0": 561
+   },
+   "referrer_artifact_types": {
+    "application/vnd.cncf.notary.signature": 28,
+    "application/vnd.cyclonedx+json": 1,
+    "application/vnd.dev.sigstore.bundle.v0.3+json": 32,
+    "application/vnd.docker.attestation.manifest.v1+json": 64
+   },
+   "crypto_evidence_artifacts": {
+    "att_tag:sig=False,signed_att=True": 10,
+    "referrers:sig=False,signed_att=True": 3,
+    "referrers:sig=True,signed_att=False": 21,
+    "referrers:sig=True,signed_att=True": 2,
+    "referrers_tag:sig=True,signed_att=False": 14,
+    "sig_tag:sig=True,signed_att=False": 22
+   },
+   "signed_channel_combinations": {
+    "att_tag+referrers": 1,
+    "att_tag+referrers+referrers_tag+sig_tag": 7,
+    "att_tag+sig_tag": 2,
+    "referrers": 7,
+    "referrers+sig_tag": 1,
+    "sig_tag": 4
+   },
+   "has_signature_k": 20,
+   "has_signed_attestation_k": 14,
+   "signed_attestation_only_k": 2,
+   "has_unsigned_attestation_k": 61
+  },
+  "track_b": {
+   "mutable_tag_eligible_k": 317,
+   "digest_pinned_eligible_k": 10,
+   "chart_signed_eligible_k": 61,
+   "manifest_kinds": {
+    "index": 248,
+    "single": 79
+   }
+  }
+ },
+ "audit20": {
+  "agree": 20,
+  "by_class": {
+   "A1": {
+    "agree": 3,
+    "total": 3
+   },
+   "A2": {
+    "agree": 3,
+    "total": 3
+   },
+   "chart_no_indexed_images": {
+    "agree": 3,
+    "total": 3
+   },
+   "image_or_tag_not_found_404": {
+    "agree": 3,
+    "total": 3
+   },
+   "non_docker_registry": {
+    "agree": 3,
+    "total": 3
+   },
+   "other_excluded_or_error": {
+    "agree": 2,
+    "total": 2
+   },
+   "signed": {
+    "agree": 3,
+    "total": 3
+   }
+  },
+  "total": 20
+ },
+ "gates": {
+  "gates": [
+   {
+    "id": 1,
+    "name": "eligible >= 240",
+    "threshold": 240,
+    "observed": 327,
+    "pass": true
+   },
+   {
+    "id": 2,
+    "name": "error bucket share of sampled <= 10%",
+    "threshold": 0.1,
+    "observed": 0.0010416666666666667,
+    "pass": true
+   },
+   {
+    "id": 3,
+    "name": "HT Track A >= 25% and 95% CI lower >= 20%",
+    "threshold": {
+     "estimate": 0.25,
+     "ci_lower": 0.2
+    },
+    "observed": {
+     "estimate": 0.9747647477321892,
+     "ci_lower": 0.9550414139038308
+    },
+    "pass": true
+   },
+   {
+    "id": 4,
+    "name": "A1 HT >= 5%, A1 raw >= 15, A1 publishers >= 10",
+    "threshold": {
+     "a1_ht": 0.05,
+     "a1_raw": 15,
+     "a1_publishers": 10
+    },
+    "observed": {
+     "a1_ht": 0.43605690944617526,
+     "a1_raw": 138,
+     "a1_publishers": 118
+    },
+    "pass": true
+   },
+   {
+    "id": 5,
+    "name": "Track A distinct owner namespaces >= 100",
+    "threshold": 100,
+    "observed": 216,
+    "pass": true
+   },
+   {
+    "id": 6,
+    "name": "LOO min Track A >= 20%",
+    "threshold": 0.2,
+    "observed": 0.9718398255657332,
+    "pass": true
+   },
+   {
+    "id": 7,
+    "name": "recent eligible Track A HT >= 20% (recent eligible raw >= 30)",
+    "threshold": {
+     "recent_ht": 0.2,
+     "recent_eligible_raw": 30
+    },
+    "observed": {
+     "recent_ht": 0.9497758162521881,
+     "recent_eligible_raw": 209
+    },
+    "pass": true
+   },
+   {
+    "id": 8,
+    "name": "manual audit 20/20 agree",
+    "threshold": "20/20",
+    "observed": "20/20",
+    "pass": true
+   }
+  ],
+  "pass_excl_audit": true,
+  "audit": "done",
+  "overall": "PASS"
+ },
+ "main": {
+  "kind": "main",
+  "seed": 113202799,
+  "n_sampled": 840,
+  "nh": {
+   "1": 40,
+   "2": 267,
+   "3": 267,
+   "4": 266
+  },
+  "buckets": {
+   "image_or_tag_not_found_404": 29,
+   "non_docker_registry": 283,
+   "eligible": 273,
+   "private_or_auth_gated": 16,
+   "chart_no_indexed_images": 233,
+   "unparseable_ref": 1,
+   "detail_error": 4,
+   "discovery_error": 1
+  },
+  "per_stratum": {
+   "1": {
+    "n": 40,
+    "eligible": 9,
+    "eligible_rate": 0.225,
+    "track_a": 8,
+    "a1": 5,
+    "track_a_raw": 0.8888888888888888,
+    "buckets": {
+     "image_or_tag_not_found_404": 8,
+     "non_docker_registry": 17,
+     "eligible": 9,
+     "private_or_auth_gated": 1,
+     "chart_no_indexed_images": 5
+    }
+   },
+   "2": {
+    "n": 267,
+    "eligible": 99,
+    "eligible_rate": 0.3707865168539326,
+    "track_a": 92,
+    "a1": 48,
+    "track_a_raw": 0.9292929292929293,
+    "buckets": {
+     "chart_no_indexed_images": 70,
+     "eligible": 99,
+     "non_docker_registry": 83,
+     "private_or_auth_gated": 2,
+     "image_or_tag_not_found_404": 13
+    }
+   },
+   "3": {
+    "n": 267,
+    "eligible": 94,
+    "eligible_rate": 0.352059925093633,
+    "track_a": 88,
+    "a1": 43,
+    "track_a_raw": 0.9361702127659575,
+    "buckets": {
+     "non_docker_registry": 91,
+     "chart_no_indexed_images": 70,
+     "eligible": 94,
+     "private_or_auth_gated": 5,
+     "unparseable_ref": 1,
+     "image_or_tag_not_found_404": 6
+    }
+   },
+   "4": {
+    "n": 266,
+    "eligible": 71,
+    "eligible_rate": 0.2669172932330827,
+    "track_a": 69,
+    "a1": 34,
+    "track_a_raw": 0.971830985915493,
+    "buckets": {
+     "non_docker_registry": 92,
+     "chart_no_indexed_images": 88,
+     "eligible": 71,
+     "private_or_auth_gated": 8,
+     "image_or_tag_not_found_404": 2,
+     "detail_error": 4,
+     "discovery_error": 1
+    }
+   }
+  },
+  "eligible": 273,
+  "classes": {
+   "A2": 127,
+   "A1": 130,
+   "signed": 15,
+   "signed_attestation_only": 1
+  },
+  "raw_counts": {
+   "track_a": "257/273",
+   "a1": "130/273",
+   "a2": "127/273",
+   "signed": "16/273",
+   "eligible_of_sampled": "273/840"
+  },
+  "track_a_k": 257,
+  "a1_k": 130,
+  "a2_k": 127,
+  "signed_k": 15,
+  "signed_attestation_only_k": 1,
+  "track_a_raw": 0.9413919413919414,
+  "track_a_wilson": [
+   0.9069282135355908,
+   0.9636061384139699
+  ],
+  "a1_raw_share": 0.47619047619047616,
+  "a2_raw_share": 0.4652014652014652,
+  "eligible_rate_ht": {
+   "estimate": 0.2887488568325076,
+   "se": 0.02071718073610807,
+   "ci": [
+    0.2481439284082423,
+    0.32935378525677295
+   ],
+   "Y": 5616.454014249106,
+   "D": 19451.0
+  },
+  "track_a_ht": {
+   "estimate": 0.959691966290297,
+   "se": 0.014593307952402306,
+   "ci": [
+    0.9310896080626747,
+    0.9882943245179192
+   ],
+   "Y": 5390.065796513756,
+   "D": 5616.454014249106
+  },
+  "a1_ht": {
+   "estimate": 0.4752996412207494,
+   "se": 0.04204415491767805,
+   "ci": [
+    0.39289461117167745,
+    0.5577046712698214
+   ],
+   "Y": 2669.4985779054377,
+   "D": 5616.454014249106
+  },
+  "a2_ht": {
+   "estimate": 0.4843923250695476,
+   "se": 0.04208291357986398,
+   "ci": [
+    0.4019113294379031,
+    0.5668733207011921
+   ],
+   "Y": 2720.5672186083184,
+   "D": 5616.454014249106
+  },
+  "signed_ht": {
+   "estimate": 0.040308033709702984,
+   "se": 0.014593307952402306,
+   "ci": [
+    0.011705675482080749,
+    0.06891039193732522
+   ],
+   "Y": 226.3882177353496,
+   "D": 5616.454014249106
+  },
+  "unconditional_track_a_ht": {
+   "estimate": 0.2771099581776647,
+   "se": 0.020517912179783496,
+   "ci": [
+    0.23689558895012752,
+    0.3173243274052019
+   ],
+   "Y": 5390.065796513756,
+   "D": 19451.0
+  },
+  "error_k": 5,
+  "error_share": 0.005952380952380952,
+  "errors": [
+   {
+    "rank": 8114,
+    "stratum": 4,
+    "chart": "emmas-charts/Navidrome",
+    "bucket": "detail_error",
+    "reason": "detail HTTP 404"
+   },
+   {
+    "rank": 19327,
+    "stratum": 4,
+    "chart": "wordpress-mariadb/Wordpress",
+    "bucket": "detail_error",
+    "reason": "detail HTTP 404"
+   },
+   {
+    "rank": 14395,
+    "stratum": 4,
+    "chart": "homeenterpriseinc/IPsec",
+    "bucket": "detail_error",
+    "reason": "detail HTTP 404"
+   },
+   {
+    "rank": 9306,
+    "stratum": 4,
+    "chart": "neomanexlabs/redis",
+    "bucket": "discovery_error",
+    "reason": "sig_tag HTTP 401 for sha256:519f0189dfdee3bc0bad61fb265fe73d864b5c64020e6579ad48a45c49965635"
+   },
+   {
+    "rank": 11861,
+    "stratum": 4,
+    "chart": "smo-helm-chart/certInitializer",
+    "bucket": "detail_error",
+    "reason": "detail HTTP 404"
+   }
+  ],
+  "non_docker_registries": {
+   "registry.k8s.io": 7,
+   "ghcr.io": 144,
+   "quay.io": 44,
+   "code.forgejo.org": 1,
+   "docker.elastic.co": 7,
+   "xpkg.crossplane.io": 1,
+   "public.ecr.aws": 8,
+   "gcr.io": 10,
+   "cr.l5d.io": 1,
+   "docker.redpanda.com": 2,
+   "oci.stackable.tech": 2,
+   "lscr.io": 2,
+   "registry.access.redhat.com": 1,
+   "container-registry.oracle.com": 2,
+   "containers.promitor.io": 2,
+   "apecloud-registry.cn-zhangjiakou.cr.aliyuncs.com": 1,
+   "us-docker.pkg.dev": 2,
+   "registry.datadoghq.com": 1,
+   "registry.gitlab.com": 3,
+   "dkr.fraq.io": 1,
+   "ocr.sh": 1,
+   "codeberg.org": 1,
+   "registry.aliyuncs.com": 1,
+   "us.gcr.io": 1,
+   "share.ankra.cloud": 1,
+   "registry.cn-hangzhou.aliyuncs.com": 4,
+   "marketplace.azurecr.io": 3,
+   "registry.outcold.solutions": 1,
+   "gitlab.desy.de:5555": 1,
+   "registry.invalid": 1,
+   "acrmapfredevops.azurecr.io": 1,
+   "us-central1-docker.pkg.dev": 1,
+   "europe-west3-docker.pkg.dev": 1,
+   "jugit-registry.fz-juelich.de": 1,
+   "dcr.deniz.denizbank.com": 1,
+   "registry.hub.docker.com": 2,
+   "registry.cn-beijing.aliyuncs.com": 3,
+   "factory.talos.dev": 1,
+   "docker-registry.wikimedia.org": 2,
+   "gitlab.assist-iot.eu:5050": 1,
+   "k8scc01covidacr.azurecr.io": 1,
+   "registry.cn-shanghai.aliyuncs.com": 1,
+   "icr.io": 3,
+   "mirror.gcr.io": 1,
+   "artifactory.dyn.ntnxdpro.com": 2,
+   "registry.upwind.io": 1,
+   "cx-harbor.btech.id": 1,
+   "docker.osgeo.org": 1,
+   "cr.siemens.com": 1
+  },
+  "track_a_owners": 176,
+  "eligible_owners": 186,
+  "a1_publishers": 114,
+  "a1_owners": 80,
+  "loo": {
+   "min": 0.9465090602811215,
+   "min_cluster": "library",
+   "max": 0.9699146170244324,
+   "max_cluster": "oryd",
+   "clusters": 186
+  },
+  "recent": {
+   "eligible": 173,
+   "track_a_k": 158,
+   "track_a_ht": {
+    "estimate": 0.9437833508303152,
+    "se": 0.02041973721060125,
+    "ci": [
+     0.9037614010080763,
+     0.983805300652554
+    ],
+    "Y": 2888.6184280927037,
+    "D": 3060.6795781588803
+   }
+  },
+  "manski_errors_only": [
+   0.9154184785151523,
+   0.9615514975778048
+  ],
+  "manski_errors_plus_404": [
+   0.8723637012860648,
+   0.9633598417891482
+  ],
+  "manski_all_chart": [
+   0.2771099581776647,
+   0.9883611013451572
+  ],
+  "manski_all_chart_denominator": "full frame; every non-eligible bucket unknown, so lower bound = unconditional Track A share",
+  "discovery_channels": {
+   "eligible_charts": 273,
+   "status_counts": {
+    "att_tag:200": 5,
+    "att_tag:404": 476,
+    "referrers:200": 481,
+    "referrers_tag:200": 7,
+    "referrers_tag:404": 474,
+    "sig_tag:200": 15,
+    "sig_tag:404": 466
+   },
+   "referrers_descriptor_counts": {
+    "referrers:200:desc=0": 426,
+    "referrers:200:desc=1": 47,
+    "referrers:200:desc=2": 7,
+    "referrers:200:desc=3": 1,
+    "referrers_tag:200:desc=1": 7,
+    "referrers_tag:404:desc=0": 474
+   },
+   "referrer_artifact_types": {
+    "None": 1,
+    "application/vnd.cncf.notary.signature": 11,
+    "application/vnd.dev.sigstore.bundle.v0.3+json": 12,
+    "application/vnd.docker.attestation.manifest.v1+json": 47
+   },
+   "crypto_evidence_artifacts": {
+    "att_tag:sig=False,signed_att=True": 5,
+    "referrers:sig=False,signed_att=True": 1,
+    "referrers:sig=True,signed_att=False": 12,
+    "referrers_tag:sig=False,signed_att=True": 1,
+    "referrers_tag:sig=True,signed_att=False": 6,
+    "sig_tag:sig=True,signed_att=False": 15
+   },
+   "signed_channel_combinations": {
+    "att_tag+referrers+referrers_tag+sig_tag": 2,
+    "att_tag+referrers_tag+sig_tag": 1,
+    "att_tag+sig_tag": 2,
+    "referrers": 5,
+    "referrers+referrers_tag": 2,
+    "sig_tag": 4
+   },
+   "has_signature_k": 15,
+   "has_signed_attestation_k": 6,
+   "signed_attestation_only_k": 1,
+   "has_unsigned_attestation_k": 42
+  },
+  "track_b": {
+   "mutable_tag_eligible_k": 265,
+   "digest_pinned_eligible_k": 8,
+   "chart_signed_eligible_k": 44,
+   "manifest_kinds": {
+    "index": 208,
+    "single": 65
+   }
+  }
+ },
+ "pooled": {
+  "kind": "pooled",
+  "seed": null,
+  "n_sampled": 1800,
+  "nh": {
+   "1": 200,
+   "2": 534,
+   "3": 534,
+   "4": 532
+  },
+  "buckets": {
+   "image_or_tag_not_found_404": 79,
+   "non_docker_registry": 593,
+   "eligible": 600,
+   "chart_no_indexed_images": 473,
+   "private_or_auth_gated": 47,
+   "non_container_or_invalid_manifest": 1,
+   "detail_error": 5,
+   "unparseable_ref": 1,
+   "discovery_error": 1
+  },
+  "per_stratum": {
+   "1": {
+    "n": 200,
+    "eligible": 64,
+    "eligible_rate": 0.32,
+    "track_a": 54,
+    "a1": 34,
+    "track_a_raw": 0.84375,
+    "buckets": {
+     "image_or_tag_not_found_404": 32,
+     "non_docker_registry": 74,
+     "eligible": 64,
+     "chart_no_indexed_images": 28,
+     "private_or_auth_gated": 2
+    }
+   },
+   "2": {
+    "n": 534,
+    "eligible": 200,
+    "eligible_rate": 0.37453183520599254,
+    "track_a": 184,
+    "a1": 84,
+    "track_a_raw": 0.92,
+    "buckets": {
+     "eligible": 200,
+     "non_docker_registry": 176,
+     "chart_no_indexed_images": 127,
+     "image_or_tag_not_found_404": 26,
+     "private_or_auth_gated": 5
+    }
+   },
+   "3": {
+    "n": 534,
+    "eligible": 190,
+    "eligible_rate": 0.35580524344569286,
+    "track_a": 181,
+    "a1": 82,
+    "track_a_raw": 0.9526315789473684,
+    "buckets": {
+     "chart_no_indexed_images": 146,
+     "private_or_auth_gated": 12,
+     "eligible": 190,
+     "non_docker_registry": 173,
+     "image_or_tag_not_found_404": 11,
+     "non_container_or_invalid_manifest": 1,
+     "unparseable_ref": 1
+    }
+   },
+   "4": {
+    "n": 532,
+    "eligible": 146,
+    "eligible_rate": 0.2744360902255639,
+    "track_a": 143,
+    "a1": 68,
+    "track_a_raw": 0.9794520547945206,
+    "buckets": {
+     "chart_no_indexed_images": 172,
+     "non_docker_registry": 170,
+     "eligible": 146,
+     "private_or_auth_gated": 28,
+     "image_or_tag_not_found_404": 10,
+     "detail_error": 5,
+     "discovery_error": 1
+    }
+   }
+  },
+  "eligible": 600,
+  "classes": {
+   "A2": 294,
+   "signed": 35,
+   "A1": 268,
+   "signed_attestation_only": 3
+  },
+  "raw_counts": {
+   "track_a": "562/600",
+   "a1": "268/600",
+   "a2": "294/600",
+   "signed": "38/600",
+   "eligible_of_sampled": "600/1800"
+  },
+  "track_a_k": 562,
+  "a1_k": 268,
+  "a2_k": 294,
+  "signed_k": 35,
+  "signed_attestation_only_k": 3,
+  "track_a_raw": 0.9366666666666666,
+  "track_a_wilson": [
+   0.9142645751147632,
+   0.9535128725795142
+  ],
+  "a1_raw_share": 0.44666666666666666,
+  "a2_raw_share": 0.49,
+  "eligible_rate_ht": {
+   "estimate": 0.2962359610136929,
+   "se": 0.014571172754609832,
+   "ci": [
+    0.26767698697687675,
+    0.324794935050509
+   ],
+   "Y": 5762.08567767734,
+   "D": 19451.0
+  },
+  "track_a_ht": {
+   "estimate": 0.9671246338554125,
+   "se": 0.00862481614156548,
+   "ci": [
+    0.9502203047113252,
+    0.9840289629994997
+   ],
+   "Y": 5572.655001267213,
+   "D": 5762.08567767734
+  },
+  "a1_ht": {
+   "estimate": 0.4552288898543926,
+   "se": 0.028909794490488302,
+   "ci": [
+    0.3985667334056372,
+    0.511891046303148
+   ],
+   "Y": 2623.067866294951,
+   "D": 5762.08567767734
+  },
+  "a2_ht": {
+   "estimate": 0.5118957440010198,
+   "se": 0.02897512179281576,
+   "ci": [
+    0.4551055483914854,
+    0.5686859396105541
+   ],
+   "Y": 2949.587134972262,
+   "D": 5762.08567767734
+  },
+  "signed_ht": {
+   "estimate": 0.03287536614458755,
+   "se": 0.00862481614156548,
+   "ci": [
+    0.01597103700050031,
+    0.0497796952886748
+   ],
+   "Y": 189.43067641012644,
+   "D": 5762.08567767734
+  },
+  "unconditional_track_a_ht": {
+   "estimate": 0.2864970953301739,
+   "se": 0.014471827626818206,
+   "ci": [
+    0.2581328341674048,
+    0.31486135649294306
+   ],
+   "Y": 5572.655001267213,
+   "D": 19451.0
+  },
+  "error_k": 6,
+  "error_share": 0.0033333333333333335,
+  "errors": [
+   {
+    "rank": 18659,
+    "stratum": 4,
+    "chart": "tezoslink/tezosLink",
+    "bucket": "detail_error",
+    "reason": "detail HTTP 404"
+   },
+   {
+    "rank": 8114,
+    "stratum": 4,
+    "chart": "emmas-charts/Navidrome",
+    "bucket": "detail_error",
+    "reason": "detail HTTP 404"
+   },
+   {
+    "rank": 19327,
+    "stratum": 4,
+    "chart": "wordpress-mariadb/Wordpress",
+    "bucket": "detail_error",
+    "reason": "detail HTTP 404"
+   },
+   {
+    "rank": 14395,
+    "stratum": 4,
+    "chart": "homeenterpriseinc/IPsec",
+    "bucket": "detail_error",
+    "reason": "detail HTTP 404"
+   },
+   {
+    "rank": 9306,
+    "stratum": 4,
+    "chart": "neomanexlabs/redis",
+    "bucket": "discovery_error",
+    "reason": "sig_tag HTTP 401 for sha256:519f0189dfdee3bc0bad61fb265fe73d864b5c64020e6579ad48a45c49965635"
+   },
+   {
+    "rank": 11861,
+    "stratum": 4,
+    "chart": "smo-helm-chart/certInitializer",
+    "bucket": "detail_error",
+    "reason": "detail HTTP 404"
+   }
+  ],
+  "non_docker_registries": {
+   "registry.gitlab.com": 7,
+   "reg.kyverno.io": 1,
+   "ghcr.io": 297,
+   "docker.elastic.co": 11,
+   "quay.io": 102,
+   "mirror.gcr.io": 2,
+   "registry.datadoghq.com": 2,
+   "registry.k8s.io": 27,
+   "public.ecr.aws": 16,
+   "cgr.dev": 3,
+   "docker.gitea.com": 1,
+   "us-docker.pkg.dev": 4,
+   "cr.fluentbit.io": 1,
+   "oci.stackable.tech": 8,
+   "gcr.io": 15,
+   "8gears.container-registry.com": 1,
+   "marketplace.azurecr.io": 6,
+   "artifacts.plane.so": 1,
+   "registry.opsmill.io": 1,
+   "containers.instana.io": 1,
+   "docker.stirlingpdf.com": 1,
+   "litmuschaos.docker.scarf.sh": 1,
+   "docker.dragonflydb.io": 1,
+   "xpkg.crossplane.io": 2,
+   "cr.yandex": 1,
+   "vcr.vngcloud.vn": 1,
+   "k8s.gcr.io": 4,
+   "infracreate-registry.cn-zhangjiakou.cr.aliyuncs.com": 1,
+   "share.ankra.cloud": 2,
+   "ocr.sh": 2,
+   "dcr.deniz.denizbank.com": 2,
+   "registry.outcold.solutions": 2,
+   "europe-west6-docker.pkg.dev": 1,
+   "registry.cn-shanghai.aliyuncs.com": 3,
+   "harbor.ntppool.org": 1,
+   "registry.redhat.io": 2,
+   "docker-registry.wikimedia.org": 3,
+   "artifactory.cloud.statcan.ca": 2,
+   "registry.cloud.soda.io": 1,
+   "harbor.docker-service.de": 2,
+   "icr.io": 5,
+   "nvcr.io": 1,
+   "artifactory.dyn.ntnxdpro.com": 3,
+   "mcr.microsoft.com": 1,
+   "codeberg.org": 2,
+   "gitlab.example.com": 1,
+   "registry.upwind.io": 2,
+   "code.forgejo.org": 1,
+   "cr.l5d.io": 1,
+   "docker.redpanda.com": 2,
+   "lscr.io": 2,
+   "registry.access.redhat.com": 1,
+   "container-registry.oracle.com": 2,
+   "containers.promitor.io": 2,
+   "apecloud-registry.cn-zhangjiakou.cr.aliyuncs.com": 1,
+   "dkr.fraq.io": 1,
+   "registry.aliyuncs.com": 1,
+   "us.gcr.io": 1,
+   "registry.cn-hangzhou.aliyuncs.com": 4,
+   "gitlab.desy.de:5555": 1,
+   "registry.invalid": 1,
+   "acrmapfredevops.azurecr.io": 1,
+   "us-central1-docker.pkg.dev": 1,
+   "europe-west3-docker.pkg.dev": 1,
+   "jugit-registry.fz-juelich.de": 1,
+   "registry.hub.docker.com": 2,
+   "registry.cn-beijing.aliyuncs.com": 3,
+   "factory.talos.dev": 1,
+   "gitlab.assist-iot.eu:5050": 1,
+   "k8scc01covidacr.azurecr.io": 1,
+   "cx-harbor.btech.id": 1,
+   "docker.osgeo.org": 1,
+   "cr.siemens.com": 1
+  },
+  "track_a_owners": 356,
+  "eligible_owners": 375,
+  "a1_publishers": 214,
+  "a1_owners": 154,
+  "loo": {
+   "min": 0.9602333008053965,
+   "min_cluster": "library",
+   "max": 0.9728172422062173,
+   "max_cluster": "epamedp",
+   "clusters": 375
+  },
+  "recent": {
+   "eligible": 382,
+   "track_a_k": 346,
+   "track_a_ht": {
+    "estimate": 0.9461427698064151,
+    "se": 0.014122731403741212,
+    "ci": [
+     0.9184627246734128,
+     0.9738228149394174
+    ],
+    "Y": 2807.8781504322606,
+    "D": 2967.7108360789616
+   }
+  },
+  "manski_errors_only": [
+   0.9405218731679681,
+   0.9680289387065565
+  ],
+  "manski_errors_plus_404": [
+   0.8756397544641115,
+   0.9702344697559755
+  ],
+  "manski_all_chart": [
+   0.2864970953301739,
+   0.990261134316481
+  ],
+  "manski_all_chart_denominator": "full frame; every non-eligible bucket unknown, so lower bound = unconditional Track A share",
+  "discovery_channels": {
+   "eligible_charts": 600,
+   "status_counts": {
+    "att_tag:200": 15,
+    "att_tag:404": 1041,
+    "referrers:200": 1056,
+    "referrers_tag:200": 21,
+    "referrers_tag:404": 1035,
+    "sig_tag:200": 37,
+    "sig_tag:404": 1019
+   },
+   "referrers_descriptor_counts": {
+    "referrers:200:desc=0": 917,
+    "referrers:200:desc=1": 123,
+    "referrers:200:desc=15": 1,
+    "referrers:200:desc=2": 10,
+    "referrers:200:desc=3": 3,
+    "referrers:200:desc=4": 2,
+    "referrers_tag:200:desc=1": 21,
+    "referrers_tag:404:desc=0": 1035
+   },
+   "referrer_artifact_types": {
+    "None": 1,
+    "application/vnd.cncf.notary.signature": 39,
+    "application/vnd.cyclonedx+json": 1,
+    "application/vnd.dev.sigstore.bundle.v0.3+json": 44,
+    "application/vnd.docker.attestation.manifest.v1+json": 111
+   },
+   "crypto_evidence_artifacts": {
+    "att_tag:sig=False,signed_att=True": 15,
+    "referrers:sig=False,signed_att=True": 4,
+    "referrers:sig=True,signed_att=False": 33,
+    "referrers:sig=True,signed_att=True": 2,
+    "referrers_tag:sig=False,signed_att=True": 1,
+    "referrers_tag:sig=True,signed_att=False": 20,
+    "sig_tag:sig=True,signed_att=False": 37
+   },
+   "signed_channel_combinations": {
+    "att_tag+referrers": 1,
+    "att_tag+referrers+referrers_tag+sig_tag": 9,
+    "att_tag+referrers_tag+sig_tag": 1,
+    "att_tag+sig_tag": 4,
+    "referrers": 12,
+    "referrers+referrers_tag": 2,
+    "referrers+sig_tag": 1,
+    "sig_tag": 8
+   },
+   "has_signature_k": 35,
+   "has_signed_attestation_k": 20,
+   "signed_attestation_only_k": 3,
+   "has_unsigned_attestation_k": 103
+  },
+  "track_b": {
+   "mutable_tag_eligible_k": 582,
+   "digest_pinned_eligible_k": 18,
+   "chart_signed_eligible_k": 105,
+   "manifest_kinds": {
+    "index": 456,
+    "single": 144
+   }
+  }
+ },
+ "p113_overlap": {
+  "overlap_n": 250,
+  "overlap_eligible": 76,
+  "excluded_analysis": {
+   "kind": "pooled_excl_p113_overlap",
+   "seed": null,
+   "n_sampled": 1550,
+   "nh": {
+    "1": 40,
+    "2": 474,
+    "3": 512,
+    "4": 524
+   },
+   "buckets": {
+    "non_docker_registry": 498,
+    "eligible": 524,
+    "image_or_tag_not_found_404": 46,
+    "chart_no_indexed_images": 431,
+    "private_or_auth_gated": 43,
+    "non_container_or_invalid_manifest": 1,
+    "detail_error": 5,
+    "unparseable_ref": 1,
+    "discovery_error": 1
+   },
+   "per_stratum": {
+    "1": {
+     "n": 40,
+     "eligible": 15,
+     "eligible_rate": 0.375,
+     "track_a": 14,
+     "a1": 5,
+     "track_a_raw": 0.9333333333333333,
+     "buckets": {
+      "non_docker_registry": 18,
+      "eligible": 15,
+      "image_or_tag_not_found_404": 2,
+      "chart_no_indexed_images": 5
+     }
+    },
+    "2": {
+     "n": 474,
+     "eligible": 180,
+     "eligible_rate": 0.379746835443038,
+     "track_a": 164,
+     "a1": 74,
+     "track_a_raw": 0.9111111111111111,
+     "buckets": {
+      "eligible": 180,
+      "non_docker_registry": 150,
+      "chart_no_indexed_images": 116,
+      "image_or_tag_not_found_404": 23,
+      "private_or_auth_gated": 5
+     }
+    },
+    "3": {
+     "n": 512,
+     "eligible": 184,
+     "eligible_rate": 0.359375,
+     "track_a": 175,
+     "a1": 78,
+     "track_a_raw": 0.9510869565217391,
+     "buckets": {
+      "chart_no_indexed_images": 142,
+      "private_or_auth_gated": 11,
+      "eligible": 184,
+      "non_docker_registry": 162,
+      "image_or_tag_not_found_404": 11,
+      "non_container_or_invalid_manifest": 1,
+      "unparseable_ref": 1
+     }
+    },
+    "4": {
+     "n": 524,
+     "eligible": 145,
+     "eligible_rate": 0.2767175572519084,
+     "track_a": 142,
+     "a1": 68,
+     "track_a_raw": 0.9793103448275862,
+     "buckets": {
+      "chart_no_indexed_images": 168,
+      "non_docker_registry": 168,
+      "eligible": 145,
+      "private_or_auth_gated": 27,
+      "image_or_tag_not_found_404": 10,
+      "detail_error": 5,
+      "discovery_error": 1
+     }
+    }
+   },
+   "eligible": 524,
+   "classes": {
+    "A1": 225,
+    "A2": 270,
+    "signed": 27,
+    "signed_attestation_only": 2
+   },
+   "raw_counts": {
+    "track_a": "495/524",
+    "a1": "225/524",
+    "a2": "270/524",
+    "signed": "29/524",
+    "eligible_of_sampled": "524/1550"
+   },
+   "track_a_k": 495,
+   "a1_k": 225,
+   "a2_k": 270,
+   "signed_k": 27,
+   "signed_attestation_only_k": 2,
+   "track_a_raw": 0.9446564885496184,
+   "track_a_wilson": [
+    0.9216478808768267,
+    0.9611929649097806
+   ],
+   "a1_raw_share": 0.42938931297709926,
+   "a2_raw_share": 0.5152671755725191,
+   "eligible_rate_ht": {
+    "estimate": 0.29948736856322444,
+    "se": 0.014762980773938226,
+    "ci": [
+     0.27055245771361336,
+     0.3284222794128355
+    ],
+    "Y": 5825.328805923278,
+    "D": 19451.0
+   },
+   "track_a_ht": {
+    "estimate": 0.9668447853676303,
+    "se": 0.008759411184113363,
+    "ci": [
+     0.9496766547855707,
+     0.9840129159496899
+    ],
+    "Y": 5632.188779058766,
+    "D": 5825.328805923278
+   },
+   "a1_ht": {
+    "estimate": 0.45258858512915273,
+    "se": 0.029041305363674504,
+    "ci": [
+     0.3956686721033438,
+     0.5095084981549617
+    ],
+    "Y": 2636.477322184913,
+    "D": 5825.328805923278
+   },
+   "a2_ht": {
+    "estimate": 0.5142562002384775,
+    "se": 0.029100046259604957,
+    "ci": [
+     0.45722115717131717,
+     0.5712912433056379
+    ],
+    "Y": 2995.7114568738525,
+    "D": 5825.328805923278
+   },
+   "signed_ht": {
+    "estimate": 0.033155214632369645,
+    "se": 0.008759411184113362,
+    "ci": [
+     0.015987084050310085,
+     0.0503233452144292
+    ],
+    "Y": 193.14002686451187,
+    "D": 5825.328805923278
+   },
+   "unconditional_track_a_ht": {
+    "estimate": 0.28955780057882713,
+    "se": 0.014661419889439167,
+    "ci": [
+     0.2608219454066424,
+     0.3182936557510119
+    ],
+    "Y": 5632.188779058766,
+    "D": 19451.0
+   },
+   "error_k": 6,
+   "error_share": 0.003870967741935484,
+   "errors": [
+    {
+     "rank": 18659,
+     "stratum": 4,
+     "chart": "tezoslink/tezosLink",
+     "bucket": "detail_error",
+     "reason": "detail HTTP 404"
+    },
+    {
+     "rank": 8114,
+     "stratum": 4,
+     "chart": "emmas-charts/Navidrome",
+     "bucket": "detail_error",
+     "reason": "detail HTTP 404"
+    },
+    {
+     "rank": 19327,
+     "stratum": 4,
+     "chart": "wordpress-mariadb/Wordpress",
+     "bucket": "detail_error",
+     "reason": "detail HTTP 404"
+    },
+    {
+     "rank": 14395,
+     "stratum": 4,
+     "chart": "homeenterpriseinc/IPsec",
+     "bucket": "detail_error",
+     "reason": "detail HTTP 404"
+    },
+    {
+     "rank": 9306,
+     "stratum": 4,
+     "chart": "neomanexlabs/redis",
+     "bucket": "discovery_error",
+     "reason": "sig_tag HTTP 401 for sha256:519f0189dfdee3bc0bad61fb265fe73d864b5c64020e6579ad48a45c49965635"
+    },
+    {
+     "rank": 11861,
+     "stratum": 4,
+     "chart": "smo-helm-chart/certInitializer",
+     "bucket": "detail_error",
+     "reason": "detail HTTP 404"
+    }
+   ],
+   "non_docker_registries": {
+    "reg.kyverno.io": 1,
+    "ghcr.io": 263,
+    "quay.io": 75,
+    "docker.elastic.co": 6,
+    "registry.k8s.io": 15,
+    "docker.gitea.com": 1,
+    "oci.stackable.tech": 7,
+    "8gears.container-registry.com": 1,
+    "marketplace.azurecr.io": 5,
+    "artifacts.plane.so": 1,
+    "registry.opsmill.io": 1,
+    "containers.instana.io": 1,
+    "cgr.dev": 2,
+    "docker.stirlingpdf.com": 1,
+    "litmuschaos.docker.scarf.sh": 1,
+    "registry.gitlab.com": 5,
+    "us-docker.pkg.dev": 3,
+    "docker.dragonflydb.io": 1,
+    "xpkg.crossplane.io": 1,
+    "public.ecr.aws": 13,
+    "cr.yandex": 1,
+    "gcr.io": 14,
+    "vcr.vngcloud.vn": 1,
+    "k8s.gcr.io": 4,
+    "infracreate-registry.cn-zhangjiakou.cr.aliyuncs.com": 1,
+    "share.ankra.cloud": 2,
+    "ocr.sh": 2,
+    "dcr.deniz.denizbank.com": 1,
+    "registry.outcold.solutions": 2,
+    "europe-west6-docker.pkg.dev": 1,
+    "harbor.ntppool.org": 1,
+    "registry.redhat.io": 2,
+    "artifactory.cloud.statcan.ca": 2,
+    "registry.cloud.soda.io": 1,
+    "harbor.docker-service.de": 2,
+    "icr.io": 5,
+    "nvcr.io": 1,
+    "artifactory.dyn.ntnxdpro.com": 3,
+    "mcr.microsoft.com": 1,
+    "codeberg.org": 2,
+    "registry.cn-shanghai.aliyuncs.com": 2,
+    "gitlab.example.com": 1,
+    "registry.upwind.io": 2,
+    "code.forgejo.org": 1,
+    "cr.l5d.io": 1,
+    "docker.redpanda.com": 2,
+    "lscr.io": 2,
+    "registry.access.redhat.com": 1,
+    "container-registry.oracle.com": 2,
+    "containers.promitor.io": 2,
+    "apecloud-registry.cn-zhangjiakou.cr.aliyuncs.com": 1,
+    "registry.datadoghq.com": 1,
+    "dkr.fraq.io": 1,
+    "registry.aliyuncs.com": 1,
+    "us.gcr.io": 1,
+    "registry.cn-hangzhou.aliyuncs.com": 4,
+    "gitlab.desy.de:5555": 1,
+    "registry.invalid": 1,
+    "acrmapfredevops.azurecr.io": 1,
+    "us-central1-docker.pkg.dev": 1,
+    "europe-west3-docker.pkg.dev": 1,
+    "jugit-registry.fz-juelich.de": 1,
+    "registry.hub.docker.com": 2,
+    "registry.cn-beijing.aliyuncs.com": 3,
+    "factory.talos.dev": 1,
+    "docker-registry.wikimedia.org": 2,
+    "gitlab.assist-iot.eu:5050": 1,
+    "k8scc01covidacr.azurecr.io": 1,
+    "mirror.gcr.io": 1,
+    "cx-harbor.btech.id": 1,
+    "docker.osgeo.org": 1,
+    "cr.siemens.com": 1
+   },
+   "track_a_owners": 333,
+   "eligible_owners": 349,
+   "a1_publishers": 193,
+   "a1_owners": 139,
+   "loo": {
+    "min": 0.9600302835982187,
+    "min_cluster": "library",
+    "max": 0.972590539596663,
+    "max_cluster": "epamedp",
+    "clusters": 349
+   },
+   "recent": {
+    "eligible": 315,
+    "track_a_k": 288,
+    "track_a_ht": {
+     "estimate": 0.9457431508350047,
+     "se": 0.014395622144129976,
+     "ci": [
+      0.9175282496749071,
+      0.9739580519951023
+     ],
+     "Y": 2838.0769241996004,
+     "D": 3000.8960907555484
+    }
+   },
+   "manski_errors_only": [
+    0.9401399485916493,
+    0.9677605524156921
+   ],
+   "manski_errors_plus_404": [
+    0.8779914322826001,
+    0.9698917604735878
+   ],
+   "manski_all_chart": [
+    0.28955780057882713,
+    0.9900704320156027
+   ],
+   "manski_all_chart_denominator": "full frame; every non-eligible bucket unknown, so lower bound = unconditional Track A share",
+   "discovery_channels": {
+    "eligible_charts": 524,
+    "status_counts": {
+     "att_tag:200": 10,
+     "att_tag:404": 901,
+     "referrers:200": 911,
+     "referrers_tag:200": 11,
+     "referrers_tag:404": 900,
+     "sig_tag:200": 25,
+     "sig_tag:404": 886
+    },
+    "referrers_descriptor_counts": {
+     "referrers:200:desc=0": 803,
+     "referrers:200:desc=1": 94,
+     "referrers:200:desc=15": 1,
+     "referrers:200:desc=2": 10,
+     "referrers:200:desc=3": 3,
+     "referrers_tag:200:desc=1": 11,
+     "referrers_tag:404:desc=0": 900
+    },
+    "referrer_artifact_types": {
+     "None": 1,
+     "application/vnd.cncf.notary.signature": 19,
+     "application/vnd.cyclonedx+json": 1,
+     "application/vnd.dev.sigstore.bundle.v0.3+json": 38,
+     "application/vnd.docker.attestation.manifest.v1+json": 90
+    },
+    "crypto_evidence_artifacts": {
+     "att_tag:sig=False,signed_att=True": 10,
+     "referrers:sig=False,signed_att=True": 2,
+     "referrers:sig=True,signed_att=False": 22,
+     "referrers:sig=True,signed_att=True": 2,
+     "referrers_tag:sig=False,signed_att=True": 1,
+     "referrers_tag:sig=True,signed_att=False": 10,
+     "sig_tag:sig=True,signed_att=False": 25
+    },
+    "signed_channel_combinations": {
+     "att_tag+referrers": 1,
+     "att_tag+referrers+referrers_tag+sig_tag": 4,
+     "att_tag+referrers_tag+sig_tag": 1,
+     "att_tag+sig_tag": 4,
+     "referrers": 10,
+     "referrers+referrers_tag": 2,
+     "sig_tag": 7
+    },
+    "has_signature_k": 27,
+    "has_signed_attestation_k": 13,
+    "signed_attestation_only_k": 2,
+    "has_unsigned_attestation_k": 85
+   },
+   "track_b": {
+    "mutable_tag_eligible_k": 512,
+    "digest_pinned_eligible_k": 12,
+    "chart_signed_eligible_k": 79,
+    "manifest_kinds": {
+     "index": 387,
+     "single": 137
+    }
+   }
+  }
+ }
+}
